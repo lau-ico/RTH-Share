@@ -3,21 +3,21 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 54;;AC;;;;;
 55;;FIGO;;;;;
 56;;GLEASON;;;;;
-57;;CLARK;I;I: Lesions que només comprometen l’epidermis (melanoma in situ), no invasiu;I: Lesiones que solo compromenten epidermis, no invasivo;;
-58;;CLARK;II;II: Invasió de la dermis papil·lar, no arriba a la interfície dèrmica papil·lar reticular;II: Invasión de la dermis papilar, no llega a la interfaz dérmica papilar reticular;;
-59;;CLARK;III;III: La invasió omple i expandeix la dermis papil·lar, però no penetra la dermis reticular;III: La invasión llena y expande la dermis papilar, pero no penetra dermis reticular;;
-60;;CLARK;IV;IV: Invasió de la dermis reticular, però no del teixit subcutani;IV: Invasión de la dermis reticular, pero no del tejido subcutaneo;;
-61;;CLARK;V;V: Invasió a través de la dermis reticular del teixit subcutani;V: Invasión a través de la dermis reticular del tejido subcutaneo;;
+57;;CLARK;I;I: Lesions que nomÃ©s comprometen lÂ´epidermis (melanoma in situ), no invasiu;I: Lesiones que solo compromenten epidermis, no invasivo;;
+58;;CLARK;II;II: InvasiÃ³ de la dermis papilÂ·lar, no arriba a la interfÃ­cie dÃ¨rmica papilÂ·lar reticular;II: InvasiÃ³n de la dermis papilar, no llega a la interfaz dÃ©rmica papilar reticular;;
+59;;CLARK;III;III: La invasiÃ³ omple i expandeix la dermis papilÂ·lar, perÃ² no penetra la dermis reticular;III: La invasiÃ³n llena y expande la dermis papilar, pero no penetra dermis reticular;;
+60;;CLARK;IV;IV: InvasiÃ³ de la dermis reticular, perÃ² no del teixit subcutani;IV: InvasiÃ³n de la dermis reticular, pero no del tejido subcutaneo;;
+61;;CLARK;V;V: InvasiÃ³ a travÃ©s de la dermis reticular del teixit subcutani;V: InvasiÃ³n a travÃ©s de la dermis reticular del tejido subcutaneo;;
 64;;AC;A;A: No infiltra a la muscular;A: No infiltra a la muscular;;
 65;;AC;B1;B1: No infiltra serosa ni grassa;B1: No infiltra serosa ni grasa;;
 66;;AC;B2;B2: Infiltra serosa o grassa perirrectal;B2: Infiltra serosa o grasa perirrectal;;
-67;;AC;B3;B3: Afecta òrgans veïns;B3: Afecta órganos vecinos;;
-68;;AC;C1;C1: A, B1 amb afectació de menys de 4 ganglis;C1: A, B1 con afectación de menos de 4 ganglios;;
-69;;AC;C2;C2: A, B1, B2 amb afectació de 4 o més ganglis;C2: A, B1, B2 con afectación de 4 o más ganglios;;
-70;;AC;C3;C3: A, B1, B2, B3 amb afectació de ganglis mesentèrics;C3: A, B1, B2, B3 con afectación de ganglios mesentéricos;;
-71;;AC;D;D: Metàstasi a distància;D: Metástasis a distancia;;
-72;;AC;B;B: Infiltra a la muscular però no als ganglis;B: Infiltra a la muscular pero no a los ganglios;;
-73;;AC;C;C: Afectació ganglionar;C: Afectación ganglionar;;
+67;;AC;B3;B3: Afecta Ã²rgans veÃ¯ns;B3: Afecta Ã³rganos vecinos;;
+68;;AC;C1;C1: A, B1 amb afectaciÃ³ de menys de 4 ganglis;C1: A, B1 con afectaciÃ³n de menos de 4 ganglios;;
+69;;AC;C2;C2: A, B1, B2 amb afectaciÃ³ de 4 o mÃ©s ganglis;C2: A, B1, B2 con afectaciÃ³n de 4 o mÃ¡s ganglios;;
+70;;AC;C3;C3: A, B1, B2, B3 amb afectaciÃ³ de ganglis mesentÃ¨rics;C3: A, B1, B2, B3 con afectaciÃ³n de ganglios mesentÃ©ricos;;
+71;;AC;D;D: MetÃ stasi a distÃ ncia;D: MetÃ¡stasis a distancia;;
+72;;AC;B;B: Infiltra a la muscular perÃ² no als ganglis;B: Infiltra a la muscular pero no a los ganglios;;
+73;;AC;C;C: AfectaciÃ³ ganglionar;C: AfectaciÃ³n ganglionar;;
 77;;FIGO;0;0;0;;
 78;;FIGO;I;I;I;;
 79;;FIGO;IA;IA;IA;;
@@ -38,11 +38,11 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 94;;FIGO;III;III;III;;
 95;;FIGO;IIIA;IIIA;IIIA;;
 96;;FIGO;IIIA1i;IIIA1i;IIIA1i;;
-98;;GLEASON;1;1: 6 o menys (càncer de baix grau);1: 6 o menos (cáncer de grado bajo);;1
-99;;GLEASON;2;2: 3 + 4 = 7 (càncer de mitjà grau);2: 3 + 4 = 7 (cáncer de grado medio);;2
-100;;GLEASON;3;3: 4 +3 = 7 (càncer de mitjà grau);3: 4 +3 = 7 (cáncer de grado medio);;3
-101;;GLEASON;4;4: 8 (càncer de grau alt);4: 8 (cáncer de grado alto);;4
-102;;GLEASON;5;5: 9 a 10 (càncer de grau alt);5: 9 a 10 (cáncer de grado alto);;5
+98;;GLEASON;1;1: 6 o menys (cÃ ncer de baix grau);1: 6 o menos (cÃ¡ncer de grado bajo);;1
+99;;GLEASON;2;2: 3 + 4 = 7 (cÃ ncer de mitjÃ  grau);2: 3 + 4 = 7 (cÃ¡ncer de grado medio);;2
+100;;GLEASON;3;3: 4 +3 = 7 (cÃ ncer de mitjÃ  grau);3: 4 +3 = 7 (cÃ¡ncer de grado medio);;3
+101;;GLEASON;4;4: 8 (cÃ ncer de grau alt);4: 8 (cÃ¡ncer de grado alto);;4
+102;;GLEASON;5;5: 9 a 10 (cÃ ncer de grau alt);5: 9 a 10 (cÃ¡ncer de grado alto);;5
 110;;T;0;0;0;7, 8;
 111;;T;1;1;1;7, 8;
 112;;T;1a;1a;1a;7, 8;
@@ -163,24 +163,24 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 1234;;GRAU_DIF;1;1: Ben diferenciat;1: Bien diferenciado;;
 1235;;GRAU_DIF;2;2: Moderadament diferenciat;2: Moderadamente diferenciado;;
 1236;;GRAU_DIF;3;3: Pobrament diferenciat;3: Pobremente diferenciado;;
-1237;;GRAU_DIF;4;4: Indiferenciat, anaplàstic;4: Indiferenciado, anaplástico;;
-1238;;GRAU_DIF;5;5: Cèl·lula T, precursor T;5: Célula T, precursor T;;
-1239;;GRAU_DIF;6;6: Cèl·lula B, Pre-B, precursor B;6: Célula B, Pre-B, precursor B;;
-1240;;GRAU_DIF;7;7: Cèl·lula nul·la, No T i no B;7: Célula nula, No T y no B;;
-1241;;GRAU_DIF;8;8: Cèl·lules NK  (cèl·lula assassina natural);8: Células NK (célula asesina natural);;
-1243;;ARBOR_E;I;I: Afectació d’una sola regió ganglionar;I: Afectación de una sola región ganglionar;;
-1244;;ARBOR_E;II;II: Afectació de ? 2 regions ganglionars del mateix costat del diafragma;II: Afectación de ? 2 regiones ganglionares del mismo lado del diafragma;;
-1245;;ARBOR_E;III;III: Afectació de regions ganglionars als dos costats del diafragma;III: Afectación de regiones ganglionares a ambos lados del diafragma;;
-1246;;ARBOR_E;III1;III1: Amb o sense nòduls esplènics, hil·liars, celíacs o portals;III1: Con o sin nódulos esplénicos, hiliares, celíacos o portales;;
-1247;;ARBOR_E;III2;III2: Amb nòduls paraaòrtics, ilíacs o mesentèrics;III2: Con  nódulos paraaórticos, ilíacos o mesentéricos;;
-1248;;ARBOR_E;IV;IV: Amb llocs extraganglionars més enllà dels designats en E;IV: Con lugares extraganglionares más allá de los designados en E;;
-1249;;ARBOR_N;A;A: Sense simptomes;A: Sin síntomas;;
-1250;;ARBOR_N;B;B: Febre, sudoració profusa o pèrdua de pes;B: Fiebre, soduración profusa o pérdida de peso;;
-1251;;ARBOR_E;IIBulky;IIBulky: Massa nodal única >10cm o >1/3 d'ample del mediastí;IIBulky: Masa nodal única >10cm o >1/3 de ancho del mediastino;;
-1252;;ARBOR_E;IE;IE: Afectació d’un lloc extranodal contigu al lloc ganglionar afectat;IE: Afectación de un lugar extranodal contiguo al lugar ganglionar afectado;;
+1237;;GRAU_DIF;4;4: Indiferenciat, anaplÃ stic;4: Indiferenciado, anaplÃ¡stico;;
+1238;;GRAU_DIF;5;5: CÃ¨lÂ·lula T, precursor T;5: CÃ©lula T, precursor T;;
+1239;;GRAU_DIF;6;6: CÃ¨lÂ·lula B, Pre-B, precursor B;6: CÃ©lula B, Pre-B, precursor B;;
+1240;;GRAU_DIF;7;7: CÃ¨lÂ·lula nulÂ·la, No T i no B;7: CÃ©lula nula, No T y no B;;
+1241;;GRAU_DIF;8;8: CÃ¨lÂ·lules NK  (cÃ¨lÂ·lula assassina natural);8: CÃ©lulas NK (cÃ©lula asesina natural);;
+1243;;ARBOR_E;I;I: AfectaciÃ³ dÂ´una sola regiÃ³ ganglionar;I: AfectaciÃ³n de una sola regiÃ³n ganglionar;;
+1244;;ARBOR_E;II;II: AfectaciÃ³ de ? 2 regions ganglionars del mateix costat del diafragma;II: AfectaciÃ³n de ? 2 regiones ganglionares del mismo lado del diafragma;;
+1245;;ARBOR_E;III;III: AfectaciÃ³ de regions ganglionars als dos costats del diafragma;III: AfectaciÃ³n de regiones ganglionares a ambos lados del diafragma;;
+1246;;ARBOR_E;III1;III1: Amb o sense nÃ²duls esplÃ¨nics, hilÂ·liars, celÃ­acs o portals;III1: Con o sin nÃ³dulos esplÃ©nicos, hiliares, celÃ­acos o portales;;
+1247;;ARBOR_E;III2;III2: Amb nÃ²duls paraaÃ²rtics, ilÃ­acs o mesentÃ¨rics;III2: Con  nÃ³dulos paraaÃ³rticos, ilÃ­acos o mesentÃ©ricos;;
+1248;;ARBOR_E;IV;IV: Amb llocs extraganglionars mÃ©s enllÃ  dels designats en E;IV: Con lugares extraganglionares mÃ¡s allÃ¡ de los designados en E;;
+1249;;ARBOR_N;A;A: Sense simptomes;A: Sin sÃ­ntomas;;
+1250;;ARBOR_N;B;B: Febre, sudoraciÃ³ profusa o pÃ¨rdua de pes;B: Fiebre, soduraciÃ³n profusa o pÃ©rdida de peso;;
+1251;;ARBOR_E;IIBulky;IIBulky: Massa nodal Ãºnica >10cm o >1/3 d'ample del mediastÃ­;IIBulky: Masa nodal Ãºnica >10cm o >1/3 de ancho del mediastino;;
+1252;;ARBOR_E;IE;IE: AfectaciÃ³ dÂ´un lloc extranodal contigu al lloc ganglionar afectat;IE: AfectaciÃ³n de un lugar extranodal contiguo al lugar ganglionar afectado;;
 1255;;ARBOR_E;;;;;
 1256;;ARBOR_N;;;;;
-1257;;ARBOR_E;IIE;IIE: Afectació d’un òrgan i ? 1 regió ganglionar del mateix costat del diafragma;IIE: Afectación de un órgano y ? 1 región ganglionar del mismo lado del diafragma;;
+1257;;ARBOR_E;IIE;IIE: AfectaciÃ³ dÂ´un Ã²rgan i ? 1 regiÃ³ ganglionar del mateix costat del diafragma;IIE: AfectaciÃ³n de un Ã³rgano y ? 1 regiÃ³n ganglionar del mismo lado del diafragma;;
 2243;;N;+;+;+;;
 2248;;M;X;X;X;;
 2249;;GRAU_SNC;;;;;
@@ -193,20 +193,20 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 2258;;GRAU_URO;4;Indeterminat o desconegut;Indeterminado o desconocido;;
 2259;;GRAU_URO;5;Alt grau;Grado alto;;
 2260;;GRAU_DIF;9;Desconegut;Desconocido;;
-3262;;ISS;I;I: Beta-2-microglobulina inferior a 3,5 mg/L i albúmina igual o superior a 3,5 g/dL;I: Beta-2-microglobulina inferior a 3,5 mg/L i albúmina igual o superior a 3,5 g/dL;;
+3262;;ISS;I;I: Beta-2-microglobulina inferior a 3,5 mg/L i albÃºmina igual o superior a 3,5 g/dL;I: Beta-2-microglobulina inferior a 3,5 mg/L i albÃºmina igual o superior a 3,5 g/dL;;
 3263;;ISS;II;II: No compleix criteris d'estadiatge I o III;II: No cumple criterios de estadiaje I o III;;
 3264;;ISS;III;III: Beta-2-microglublina superior a 5,5 mg/L;III: Beta-2-microglublina superior a 5,5 mg/L;;
 3265;;RAI;0;0: Linfocitosis aislada;0: Linfocitosis aislada;;
-3266;;RAI;I;I: Linfocitosis, adenopatíes;I: Linfocitosis, adenopatías;;
+3266;;RAI;I;I: Linfocitosis, adenopatÃ­es;I: Linfocitosis, adenopatÃ­as;;
 3267;;RAI;II;II: Linfocitosis, esplen o hepatomegalia;II: Linfocitosis, espleno o hepatomegalia;;
 3268;;RAI;III;III: Linfocitosis, anemia (Hb < 11 g/dL);III: Linfocitosis, anemia (Hb < 11 g/dL);;
 3269;;RAI;IV;IV: Linfocitosis, plaquetopenia (<100.000/mm3);IV: Linfocitosis, plaquetopenia (<100.000/mm3);;
 3270;;ISS;;;;;
 3271;;RAI;;;;;
 3272;;BINET;;;;;
-3273;;BINET;A;A: Ni anèmia (Hb<11 g/dL) ni plaquetopènia (<100x10^9/L). Afectació de <3 àrees ganglionars;A: Ni anemia (Hb<11 g/dL) ni plaquetopenia (<100x10^9/L). Afectación de <3 áreas ganglionares;;
-3274;;BINET;B;B: Ni anèmia ni plaquetopènia. Afectació de >=3 àrees ganglionars;B: Ni anemia ni plaquetopenia. Afectación de >=3 áreas ganglionares;;
-3275;;BINET;C;C: Anèmia i/o plaquetopènia +/- afectació d'una o més àrees ganglionars;C: Anemia y/o plaquetopenia +/- afectación de una o más áreas ganglionares;;
+3273;;BINET;A;A: Ni anÃ¨mia (Hb<11 g/dL) ni plaquetopÃ¨nia (<100x10^9/L). AfectaciÃ³ de <3 Ã rees ganglionars;A: Ni anemia (Hb<11 g/dL) ni plaquetopenia (<100x10^9/L). AfectaciÃ³n de <3 Ã¡reas ganglionares;;
+3274;;BINET;B;B: Ni anÃ¨mia ni plaquetopÃ¨nia. AfectaciÃ³ de >=3 Ã rees ganglionars;B: Ni anemia ni plaquetopenia. AfectaciÃ³n de >=3 Ã¡reas ganglionares;;
+3275;;BINET;C;C: AnÃ¨mia i/o plaquetopÃ¨nia +/- afectaciÃ³ d'una o mÃ©s Ã rees ganglionars;C: Anemia y/o plaquetopenia +/- afectaciÃ³n de una o mÃ¡s Ã¡reas ganglionares;;
 3276;;FIGO;IIIA1;IIIA1;IIIA1;;
 3277;;FIGO;IIIA2;IIIA2;IIIA2;;
 3278;;RECEP_ESTROG;1;1%;1%;;1
@@ -324,7 +324,7 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3401;;IPSS;10;1.5 - 2 Risc intermig - 2;1.5 - 2 Riesgo intermedio - 2;;
 3403;;IPSS;20;>2 Alt risc;>2 Alto riesgo;;
 3407;;IPSS;;;;;
-3410;;QUE_COMITE;1;Pulmó;Pulmón;;
+3410;;QUE_COMITE;1;PulmÃ³;PulmÃ³n;;
 3411;;QUE_COMITE;2;Digestiu;Digestivo;;
 3412;;QUE_COMITE;3;Mama;Mama;;
 3413;;QUE_COMITE;4;Neuro-onco;Neuro-onco;;
@@ -332,49 +332,49 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3415;;QUE_COMITE;6;P.Mieloide;P.Mieloide;;
 3416;;QUE_COMITE;7;Pell i melanoma;Piel y melanoma;;
 3417;;QUE_COMITE;8;Cap i Coll;Cabeza y cuello;;
-3418;;QUE_COMITE;9;Urològics;Urológicos;;
-3419;;QUE_COMITE;10;Ginecològics;Ginecológicos;;
-3420;;QUE_COMITE;11;Endocrí;Endocrino;;
-3421;;QUE_COMITE;12;Hepatopancreàticbiliar;Hepatopancreáticobiliar;;
-3422;;QUE_COMITE;13;Esofagogàstrics;Esofagogàstricos;;
+3418;;QUE_COMITE;9;UrolÃ²gics;UrolÃ³gicos;;
+3419;;QUE_COMITE;10;GinecolÃ²gics;GinecolÃ³gicos;;
+3420;;QUE_COMITE;11;EndocrÃ­;Endocrino;;
+3421;;QUE_COMITE;12;HepatopancreÃ ticbiliar;HepatopancreÃ¡ticobiliar;;
+3422;;QUE_COMITE;13;EsofagogÃ strics;EsofagogÃ stricos;;
 3423;;QUE_COMITE;;;;;
 3424;;CENTRES;1;Hospital Santa Caterina;Hospital Santa Caterina;;
-3425;;CENTRES;2;Hospital de Palamós;Hospital de Palamós;;
-3426;;CENTRES;3;Hospital Sant Jaume d’Olot;Hospital Sant Jaume d’Olot;;
+3425;;CENTRES;2;Hospital de PalamÃ³s;Hospital de PalamÃ³s;;
+3426;;CENTRES;3;Hospital Sant Jaume dÂ´Olot;Hospital Sant Jaume dÂ´Olot;;
 3427;;CENTRES;4;Hospital Dr. Josep Trueta;Hospital Dr. Josep Trueta;;
-3428;;CENTRES;5;Clínica Girona;Clínica Girona;;
-3433;;CENTRES;10;Clínica Salus Infirmorum;Clínica Salus Infirmorum;;
+3428;;CENTRES;5;ClÃ­nica Girona;ClÃ­nica Girona;;
+3433;;CENTRES;10;ClÃ­nica Salus Infirmorum;ClÃ­nica Salus Infirmorum;;
 3434;;CENTRES;11;CTD;CTD;;
-3435;;CENTRES;12;Ambulatori Güell;Ambulatori Güell;;
-3436;;CENTRES;13;Gabinet Diagnòstic;Gabinet Diagnòstic;;
+3435;;CENTRES;12;Ambulatori GÃ¼ell;Ambulatori GÃ¼ell;;
+3436;;CENTRES;13;Gabinet DiagnÃ²stic;Gabinet DiagnÃ²stic;;
 3437;;CENTRES;14;Hospital de Bellvitge;Hospital de Bellvitge;;
 3438;;CENTRES;15;Hospital de Sant Pau;Hospital de Sant Pau;;
-3439;;CENTRES;16;Clínica Santa Creu;Clínica Santa Creu;;
-3440;;CENTRES;17;Clínica Dexeus;Clínica Dexeus;;
-3441;;CENTRES;18;Sagrada Familia – BCN;Sagrada Familia – BCN;;
+3439;;CENTRES;16;ClÃ­nica Santa Creu;ClÃ­nica Santa Creu;;
+3440;;CENTRES;17;ClÃ­nica Dexeus;ClÃ­nica Dexeus;;
+3441;;CENTRES;18;Sagrada Familia â€“ BCN;Sagrada Familia â€“ BCN;;
 3442;;CENTRES;19;Hospital de Can Ruti;Hospital de Can Ruti;;
-3443;;CENTRES;20;Hospital Parc Taulí;Hospital Parc Taulí;;
-3444;;CENTRES;21;Hospital de Campdevànol;Hospital de Campdevànol;;
-3445;;CENTRES;22;Hospital de la Vall d’Hebron;Hospital de la Vall d’Hebron;;
+3443;;CENTRES;20;Hospital Parc TaulÃ­;Hospital Parc TaulÃ­;;
+3444;;CENTRES;21;Hospital de CampdevÃ nol;Hospital de CampdevÃ nol;;
+3445;;CENTRES;22;Hospital de la Vall dÂ´Hebron;Hospital de la Vall dÂ´Hebron;;
 3446;;CENTRES;23;Consulta privada Dr. Viladiu;Consulta privada Dr. Viladiu;;
-3447;;CENTRES;24;Clínica Quirón;Clínica Quirón;;
+3447;;CENTRES;24;ClÃ­nica QuirÃ³n;ClÃ­nica QuirÃ³n;;
 3448;;CENTRES;25;Hospital de Vic;Hospital de Vic;;
-3449;;CENTRES;26;Hospital Clínic i Provincial;Hospital Clínic i Provincial;;
-3450;;CENTRES;27;Clínica Corachán;Clínica Corachán;;
-3451;;CENTRES;28;Clínica Platón;Clínica Platón;;
+3449;;CENTRES;26;Hospital ClÃ­nic i Provincial;Hospital ClÃ­nic i Provincial;;
+3450;;CENTRES;27;ClÃ­nica CorachÃ¡n;ClÃ­nica CorachÃ¡n;;
+3451;;CENTRES;28;ClÃ­nica PlatÃ³n;ClÃ­nica PlatÃ³n;;
 3452;;CENTRES;29;Hospital de Sant Celoni;Hospital de Sant Celoni;;
 3453;;CENTRES;30;Hospital Sant Jaume de Calella;Hospital Sant Jaume de Calella;;
 3454;;CENTRES;31;Hospital del Mar;Hospital del Mar;;
 3455;;CENTRES;32;Registro Nacional de Tumores Infantiles;Registro Nacional de Tumores Infantiles;;
-3456;;CENTRES;33;Fundació Puigvert;Fundació Puigvert;;
-3457;;CENTRES;34;Clínica Sagrat Cor;Clínica Sagrat Cor;;
+3456;;CENTRES;33;FundaciÃ³ Puigvert;FundaciÃ³ Puigvert;;
+3457;;CENTRES;34;ClÃ­nica Sagrat Cor;ClÃ­nica Sagrat Cor;;
 3458;;CENTRES;35;Hospital Sant Joan de Deu;Hospital Sant Joan de Deu;;
-3459;;CENTRES;36;Geriàtric Creu de Palau – Girona;Geriàtric Creu de Palau – Girona;;
-3460;;CENTRES;37;Centre Dermatològic Girona;Centre Dermatològic Girona;;
+3459;;CENTRES;36;GeriÃ tric Creu de Palau â€“ Girona;GeriÃ tric Creu de Palau â€“ Girona;;
+3460;;CENTRES;37;Centre DermatolÃ²gic Girona;Centre DermatolÃ²gic Girona;;
 3461;;CENTRES;38;Teknon;Teknon;;
 3462;;CENTRES;40;CEESCAT;CEESCAT;;
 3464;;CENTRES;97;privat Catalunya;privado Catalunya;;
-3465;;CENTRES;98;Altres països;Otros paises;;
+3465;;CENTRES;98;Altres paÃ¯sos;Otros paises;;
 3466;;CENTRES;99;Desconegut;Desconocido;;
 3467;;CENTRES;;;;;
 3468;;METILAT;;;;;
@@ -387,7 +387,7 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3475;;G_PN;9;Desconegut;Desconocido;;
 3476;;G_SN;;;;;
 3477;;G_SN;0;No;No;;
-3478;;G_SN;1;Sí;Sí;;
+3478;;G_SN;1;SÃ­;SÃ­;;
 3479;;G_SN;9;Desconegut;Desconocido;;
 3480;;SOKAL;;;;;
 3481;;SOKAL;0;<0.8: Baix risc;<0.8: Riesgo bajo;;
@@ -408,7 +408,7 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3496;;IPI;9;9;9;;9
 3497;;IPI;10;10;10;;10
 3498;;IPI;11;11;11;;10
-3499;;ARBOR_E;IIIS;IIIS: Amb afectació de melsa;IIIS: Con afectación de bazo;;
+3499;;ARBOR_E;IIIS;IIIS: Amb afectaciÃ³ de melsa;IIIS: Con afectaciÃ³n de bazo;;
 3500;;QUE_COMITE;14;Dolor;Dolor;;
 3501;;QUE_COMITE;15;Mieloma;Mieloma;;
 3502;;CLARK;255;Desconegut;Desconocido;;255
@@ -424,12 +424,12 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3512;;GRAU_TNE;2;G2: Grau intermedi;G2: Grado intermedio;;2
 3513;;GRAU_TNE;3;G3: Alt grau;G3: Grado alto;;3
 3514;;GRAU_TNE;255;Desconegut;Desconocido;;255
-3515;;QUE_COMITE;16;Oncologia de precisió;Oncología de precisión;;
+3515;;QUE_COMITE;16;Oncologia de precisiÃ³;OncologÃ­a de precisiÃ³n;;
 3516;;QUE_COMITE;17;Colorectal;Colorectal;;
-3517;;CENTRES;41;Hospital Moisés Broggi;Hospital Moisés Broggi;;
+3517;;CENTRES;41;Hospital MoisÃ©s Broggi;Hospital MoisÃ©s Broggi;;
 3518;;CENTRES;42;CSS Bernat Jaume Figueres;CSS Bernat Jaume Figueres;;
-3519;;CENTRES;43;CSS Gent Gran Palamós;CSS Gent Gran Palamós;;
-3520;;CENTRES;44;Hospital de Mataró;Hospital de Mataró;;
+3519;;CENTRES;43;CSS Gent Gran PalamÃ³s;CSS Gent Gran PalamÃ³s;;
+3520;;CENTRES;44;Hospital de MatarÃ³;Hospital de MatarÃ³;;
 3521;;FIGO;IA3;IA3;IA3;;
 3522;;FIGO;IIIB1;IIIB1;IIIB1;;
 3523;;FIGO;IIIB2;IIIB2;IIIB2;;
@@ -467,12 +467,12 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3562;;IPSS_R;5;Risc molt alt (> 6 punts);Riesgo muy alto (> 6 puntos);;
 3563;;IPSS_R;255;Desconegut;Desconocido;;255
 3564;;METODE_DX;;;;;
-3565;;METODE_DX;1;1 - Diagnòstic clínic;1 - Diagnóstico clínico;;
-3566;;METODE_DX;2;2 - Investigació clínica;2 - Investigación clínica;;
-3567;;METODE_DX;4;4 - Tests inmunològics i/o bioquímics específics;4 - Tests inmunológicos y/o bioquímicos específicos;;
-3568;;METODE_DX;5;5 - Citologia;5 - Citología;;
-3569;;METODE_DX;6;6 - Biòpsia de metàstasi;6 - Biopsia de metástasis;;
-3570;;METODE_DX;7;7 - Biòpsia de tumor principal;7 - Biopsia de tumor principal;;
+3565;;METODE_DX;1;1 - DiagnÃ²stic clÃ­nic;1 - DiagnÃ³stico clÃ­nico;;
+3566;;METODE_DX;2;2 - InvestigaciÃ³ clÃ­nica;2 - InvestigaciÃ³n clÃ­nica;;
+3567;;METODE_DX;4;4 - Tests inmunolÃ²gics i/o bioquÃ­mics especÃ­fics;4 - Tests inmunolÃ³gicos y/o bioquÃ­micos especÃ­ficos;;
+3568;;METODE_DX;5;5 - Citologia;5 - CitologÃ­a;;
+3569;;METODE_DX;6;6 - BiÃ²psia de metÃ stasi;6 - Biopsia de metÃ¡stasis;;
+3570;;METODE_DX;7;7 - BiÃ²psia de tumor principal;7 - Biopsia de tumor principal;;
 3571;;METODE_DX;9;9 - Desconegut;9 - Desconocido;;
 3572;;LAT;;;;;
 3573;;LAT;1;Dreta;Derecha;;
@@ -480,14 +480,14 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3575;;LAT;3;Unilateral SAI;Unilateral SAI;;
 3576;;LAT;4;Bilateral;Bilateral;;
 3577;;COMITE;;;;;
-3578;;COMITE;1;Sí;Sí;;
+3578;;COMITE;1;SÃ­;SÃ­;;
 3579;;SEXE;;;;;
 3580;;SEXE;H;Home;Hombre;;
 3581;;SEXE;D;Dona;Mujer;;
 3582;;SEXE;T;Trans;Trans;;
 3583;;COVID;;;;;
 3584;;COVID;0;No;No;;
-3585;;COVID;1;Sí;Sí;;
+3585;;COVID;1;SÃ­;SÃ­;;
 3586;;VACUNA;;;;;
 3587;;VACUNA;0;No vacunat;No vacunado;;
 3588;;VACUNA;1;Pfizer;Pfizer;;
@@ -511,7 +511,7 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3606;;G_WM;254;Indeterminat;Indeterminado;;
 3607;;G_WM;255;Desconegut;Desconocido;;
 3608;;BRCA_TIPUS;;;;;
-3609;;BRCA_TIPUS;1;Somàtic;Somático;;
+3609;;BRCA_TIPUS;1;SomÃ tic;SomÃ¡tico;;
 3610;;BRCA_TIPUS;2;Germinal;Germinal;;
 3611;;KI67;2;2%;2%;;2
 3612;;KI67;3;3%;3%;;3
@@ -580,19 +580,19 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3927;;BIOMARK;254;Indeterminat;Indeterminado;;254
 3928;;BIOMARK;255;Desconegut;Desconocido;;255
 3929;;TIPUS_BIOMARK;;;;;
-3930;;TIPUS_BIOMARK;1;Somàtic;Somático;;1
+3930;;TIPUS_BIOMARK;1;SomÃ tic;SomÃ¡tico;;1
 3931;;TIPUS_BIOMARK;2;Germinal;Germinal;;2
 3932;;BIOMARK;2;Metilat;Metilato;;4
 3933;;BIOMARK;3;Conservada;Conservada;;6
-3934;;BIOMARK;4;Perdua expressió;Pérdida expresión;;7
+3934;;BIOMARK;4;Perdua expressiÃ³;PÃ©rdida expresiÃ³n;;7
 3935;;CENTRES;6;Hospital de Figueres;Hospital de Figueres;;
-3936;;CENTRES;7;Hospital Comarcal de la Selva – Blanes;Hospital Comarcal de la Selva – Blanes;;
-3937;;CENTRES;8;Clínica Bofill;Clínica Bofill;;
+3936;;CENTRES;7;Hospital Comarcal de la Selva â€“ Blanes;Hospital Comarcal de la Selva â€“ Blanes;;
+3937;;CENTRES;8;ClÃ­nica Bofill;ClÃ­nica Bofill;;
 3938;;CENTRES;96;ABS;ABS;;
-3939;;CENTRES;9;Centre Quirúrgic Onyar (antiga Clínica Aliança);Centre Quirúrgic Onyar (antiga Clínica Aliança);;
+3939;;CENTRES;9;Centre QuirÃºrgic Onyar (antiga ClÃ­nica AlianÃ§a);Centre QuirÃºrgic Onyar (antiga ClÃ­nica AlianÃ§a);;
 3940;;BIOMARK;5;Expressat;Expresado;;8
-3941;;BIOMARK;6;Patogènica;Patogénica;;10
-3942;;BIOMARK;7;Probablement patogènica;Probablemente patogénica;;11
+3941;;BIOMARK;6;PatogÃ¨nica;PatogÃ©nica;;10
+3942;;BIOMARK;7;Probablement patogÃ¨nica;Probablemente patogÃ©nica;;11
 3943;;BIOMARK;8;No metilat;No metilato;;5
 3944;;BIOMARK;9;No expressat;No expresado;;9
 3945;;BIOMARK;10;Wild Type (NGS);Wild Type (NGS);;1
@@ -620,7 +620,7 @@ rowID;ltum;categ;valor;descr;descrES;edicio;ordre
 3967;;COMITE;0;No;No;;
 3968;;MULTIFOCAL;;;;;
 3969;;MULTIFOCAL;0;No;No;;
-3970;;MULTIFOCAL;1;Sí;Sí;;
+3970;;MULTIFOCAL;1;SÃ­;SÃ­;;
 3971;;R_ISS;9;9: No calculable;9: No calculable;;
 4968;;UNIT_MITOSIS;Desconegut;Desconegut;Desconocido;;
 4969;;FIGO;IC1;IC1;IC1;;
