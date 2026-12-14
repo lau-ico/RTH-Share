@@ -1,512 +1,628 @@
-categ;valor;descr;descrES;edicio;ordre
-AC;A;A: No infiltra a la muscular;A: No infiltra a la muscular;NULL;NULL
-AC;B;B: Infiltra a la muscular perÃ² no als ganglis;B: Infiltra a la muscular pero no a los ganglios;NULL;NULL
-AC;B1;B1: No infiltra serosa ni grassa;B1: No infiltra serosa ni grasa;NULL;NULL
-AC;B2;B2: Infiltra serosa o grassa perirrectal;B2: Infiltra serosa o grasa perirrectal;NULL;NULL
-AC;B3;B3: Afecta Ã²rgans veÃ¯ns;B3: Afecta Ã³rganos vecinos;NULL;NULL
-AC;C;C: AfectaciÃ³ ganglionar;C: AfectaciÃ³n ganglionar;NULL;NULL
-AC;C1;C1: A, B1 amb afectaciÃ³ de menys de 4 ganglis;C1: A, B1 con afectaciÃ³n de menos de 4 ganglios;NULL;NULL
-AC;C2;C2: A, B1, B2 amb afectaciÃ³ de 4 o mÃ©s ganglis;C2: A, B1, B2 con afectaciÃ³n de 4 o mÃ¡s ganglios;NULL;NULL
-AC;C3;C3: A, B1, B2, B3 amb afectaciÃ³ de ganglis mesentÃ¨rics;C3: A, B1, B2, B3 con afectaciÃ³n de ganglios mesentÃ©ricos;NULL;NULL
-AC;D;D: MetÃ stasi a distÃ ncia;D: MetÃ¡stasis a distancia;NULL;NULL
-AC;NULL;NULL;NULL;NULL;NULL
-ARBOR_E;I;I: AfectaciÃ³ dâ€™una sola regiÃ³ ganglionar;I: AfectaciÃ³n de una sola regiÃ³n ganglionar;NULL;NULL
-ARBOR_E;IE;IE: AfectaciÃ³ dâ€™un lloc extranodal contigu al lloc ganglionar afectat;IE: AfectaciÃ³n de un lugar extranodal contiguo al lugar ganglionar afectado;NULL;NULL
-ARBOR_E;II;II: AfectaciÃ³ de ? 2 regions ganglionars del mateix costat del diafragma;II: AfectaciÃ³n de ? 2 regiones ganglionares del mismo lado del diafragma;NULL;NULL
-ARBOR_E;IIBulky;IIBulky: Massa nodal Ãºnica >10cm o >1/3 d'ample del mediastÃ­;IIBulky: Masa nodal Ãºnica >10cm o >1/3 de ancho del mediastino;NULL;NULL
-ARBOR_E;IIE;IIE: AfectaciÃ³ dâ€™un Ã²rgan i ? 1 regiÃ³ ganglionar del mateix costat del diafragma;IIE: AfectaciÃ³n de un Ã³rgano y ? 1 regiÃ³n ganglionar del mismo lado del diafragma;NULL;NULL
-ARBOR_E;III;III: AfectaciÃ³ de regions ganglionars als dos costats del diafragma;III: AfectaciÃ³n de regiones ganglionares a ambos lados del diafragma;NULL;NULL
-ARBOR_E;III1;III1: Amb o sense nÃ²duls esplÃ¨nics, hilÂ·liars, celÃ­acs o portals;III1: Con o sin nÃ³dulos esplÃ©nicos, hiliares, celÃ­acos o portales;NULL;NULL
-ARBOR_E;III2;III2: Amb nÃ²duls paraaÃ²rtics, ilÃ­acs o mesentÃ¨rics;III2: Con  nÃ³dulos paraaÃ³rticos, ilÃ­acos o mesentÃ©ricos;NULL;NULL
-ARBOR_E;IIIS;IIIS: Amb afectaciÃ³ de melsa;IIIS: Con afectaciÃ³n de bazo;NULL;NULL
-ARBOR_E;IV;IV: Amb llocs extraganglionars mÃ©s enllÃ  dels designats en E;IV: Con lugares extraganglionares mÃ¡s allÃ¡ de los designados en E;NULL;NULL
-ARBOR_E;NULL;NULL;NULL;NULL;NULL
-ARBOR_N;A;A: Sense simptomes;A: Sin sÃ­ntomas;NULL;NULL
-ARBOR_N;B;B: Febre, sudoraciÃ³ profusa o pÃ¨rdua de pes;B: Fiebre, soduraciÃ³n profusa o pÃ©rdida de peso;NULL;NULL
-ARBOR_N;NULL;NULL;NULL;NULL;NULL
-B_CARREGA;255;Desconegut o indeterminat;Desconocido o indeterminado;NULL;255
-B_CARREGA;1;B0: molt baixa;B0: muy baja;NULL;NULL
-B_CARREGA;2;B1: baixa;B1: baja;NULL;NULL
-B_CARREGA;3;B2: alta;B2: alta;NULL;NULL
-B_CARREGA;NULL;NULL;NULL;NULL;NULL
-BINET;A;A: Ni anÃ¨mia (Hb<11 g/dL) ni plaquetopÃ¨nia (<100x10^9/L). AfectaciÃ³ de <3 Ã rees ganglionars;A: Ni anemia (Hb<11 g/dL) ni plaquetopenia (<100x10^9/L). AfectaciÃ³n de <3 Ã¡reas ganglionares;NULL;NULL
-BINET;B;B: Ni anÃ¨mia ni plaquetopÃ¨nia. AfectaciÃ³ de >=3 Ã rees ganglionars;B: Ni anemia ni plaquetopenia. AfectaciÃ³n de >=3 Ã¡reas ganglionares;NULL;NULL
-BINET;C;C: AnÃ¨mia i/o plaquetopÃ¨nia +/- afectaciÃ³ d'una o mÃ©s Ã rees ganglionars;C: Anemia y/o plaquetopenia +/- afectaciÃ³n de una o mÃ¡s Ã¡reas ganglionares;NULL;NULL
-BINET;NULL;NULL;NULL;NULL;NULL
-BRAF;0;Wildtype;Wildtype;NULL;NULL
-BRAF;1;Mutat;Mutado;NULL;NULL
-BRAF;254;Indeterminat;Indeterminado;NULL;NULL
-BRAF;255;Desconegut;Desconocido;NULL;NULL
-BRAF;NULL;NULL;NULL;NULL;NULL
-BRCA_PLUS;NULL;NULL;NULL;NULL;1
-BRCA_PLUS;0;Negatiu;Negativo;NULL;2
-BRCA_PLUS;1;Positiu;Positivo;NULL;3
-BRCA_PLUS;254;Indeterminat;Indeterminado;NULL;6
-BRCA_PLUS;255;Desconegut;Desconocido;NULL;7
-BRCA1;NULL;NULL;NULL;NULL;1
-BRCA1;0;Negatiu;Negativo;NULL;2
-BRCA1;1;Positiu;Positivo;NULL;3
-BRCA1;254;Indeterminat;Indeterminado;NULL;6
-BRCA1;255;Desconegut;Desconocido;NULL;7
-BRCA2;NULL;NULL;NULL;NULL;1
-BRCA2;0;Negatiu;Negativo;NULL;2
-BRCA2;1;Positiu;Positivo;NULL;3
-BRCA2;254;Indeterminat;Indeterminado;NULL;6
-BRCA2;255;Desconegut;Desconocido;NULL;7
-BRESLOW;255;Desconegut;Desconocido;NULL;255
-BRESLOW;I;I: < 1mm;I: < 1mm;NULL;NULL
-BRESLOW;II;II: 1mm - 2mm;II: 1mm - 2mm;NULL;NULL
-BRESLOW;III;III: 2mm - 4mm;III: 2mm - 4mm;NULL;NULL
-BRESLOW;IV;IV: > 4mm;IV: > 4mm;NULL;NULL
-BRESLOW;NULL;NULL;NULL;NULL;NULL
-CALR;0;Negatiu;Negativo;NULL;NULL
-CALR;1;Positiu;Positivo;NULL;NULL
-CALR;255;Desconegut o indeterminat;Desconocido o indeterminado;NULL;NULL
-CALR;NULL;NULL;NULL;NULL;NULL
-CENTRES;1;Hospital Santa Caterina;Hospital Santa Caterina;NULL;NULL
-CENTRES;2;Hospital de PalamÃ³s;Hospital de PalamÃ³s;NULL;NULL
-CENTRES;3;Hospital Sant Jaume dâ€™Olot;Hospital Sant Jaume dâ€™Olot;NULL;NULL
-CENTRES;4;Hospital Dr. Josep Trueta;Hospital Dr. Josep Trueta;NULL;NULL
-CENTRES;5;ClÃ­nica Girona;ClÃ­nica Girona;NULL;NULL
-CENTRES;6;Hospital de Figueres;Hospital de Figueres;NULL;NULL
-CENTRES;7;Hospital Comarcal de la Selva â€“ Blanes;Hospital Comarcal de la Selva â€“ Blanes;NULL;NULL
-CENTRES;8;ClÃ­nica Bofill;ClÃ­nica Bofill;NULL;NULL
-CENTRES;9;Centre QuirÃºrgic Onyar (antiga ClÃ­nica AlianÃ§a);Centre QuirÃºrgic Onyar (antiga ClÃ­nica AlianÃ§a);NULL;NULL
-CENTRES;10;ClÃ­nica Salus Infirmorum;ClÃ­nica Salus Infirmorum;NULL;NULL
-CENTRES;11;CTD;CTD;NULL;NULL
-CENTRES;12;Ambulatori GÃ¼ell;Ambulatori GÃ¼ell;NULL;NULL
-CENTRES;13;Gabinet DiagnÃ²stic;Gabinet DiagnÃ²stic;NULL;NULL
-CENTRES;14;Hospital de Bellvitge;Hospital de Bellvitge;NULL;NULL
-CENTRES;15;Hospital de Sant Pau;Hospital de Sant Pau;NULL;NULL
-CENTRES;16;ClÃ­nica Santa Creu;ClÃ­nica Santa Creu;NULL;NULL
-CENTRES;17;ClÃ­nica Dexeus;ClÃ­nica Dexeus;NULL;NULL
-CENTRES;18;Sagrada Familia â€“ BCN;Sagrada Familia â€“ BCN;NULL;NULL
-CENTRES;19;Hospital de Can Ruti;Hospital de Can Ruti;NULL;NULL
-CENTRES;20;Hospital Parc TaulÃ­;Hospital Parc TaulÃ­;NULL;NULL
-CENTRES;21;Hospital de CampdevÃ nol;Hospital de CampdevÃ nol;NULL;NULL
-CENTRES;22;Hospital de la Vall dâ€™Hebron;Hospital de la Vall dâ€™Hebron;NULL;NULL
-CENTRES;23;Consulta privada Dr. Viladiu;Consulta privada Dr. Viladiu;NULL;NULL
-CENTRES;24;ClÃ­nica QuirÃ³n;ClÃ­nica QuirÃ³n;NULL;NULL
-CENTRES;25;Hospital de Vic;Hospital de Vic;NULL;NULL
-CENTRES;26;Hospital ClÃ­nic i Provincial;Hospital ClÃ­nic i Provincial;NULL;NULL
-CENTRES;27;ClÃ­nica CorachÃ¡n;ClÃ­nica CorachÃ¡n;NULL;NULL
-CENTRES;28;ClÃ­nica PlatÃ³n;ClÃ­nica PlatÃ³n;NULL;NULL
-CENTRES;29;Hospital de Sant Celoni;Hospital de Sant Celoni;NULL;NULL
-CENTRES;30;Hospital Sant Jaume de Calella;Hospital Sant Jaume de Calella;NULL;NULL
-CENTRES;31;Hospital del Mar;Hospital del Mar;NULL;NULL
-CENTRES;32;Registro Nacional de Tumores Infantiles;Registro Nacional de Tumores Infantiles;NULL;NULL
-CENTRES;33;FundaciÃ³ Puigvert;FundaciÃ³ Puigvert;NULL;NULL
-CENTRES;34;ClÃ­nica Sagrat Cor;ClÃ­nica Sagrat Cor;NULL;NULL
-CENTRES;35;Hospital Sant Joan de Deu;Hospital Sant Joan de Deu;NULL;NULL
-CENTRES;36;GeriÃ tric Creu de Palau â€“ Girona;GeriÃ tric Creu de Palau â€“ Girona;NULL;NULL
-CENTRES;37;Centre DermatolÃ²gic Girona;Centre DermatolÃ²gic Girona;NULL;NULL
-CENTRES;38;Teknon;Teknon;NULL;NULL
-CENTRES;40;CEESCAT;CEESCAT;NULL;NULL
-CENTRES;41;Hospital MoisÃ©s Broggi;Hospital MoisÃ©s Broggi;NULL;NULL
-CENTRES;42;CSS Bernat Jaume Figueres;CSS Bernat Jaume Figueres;NULL;NULL
-CENTRES;43;CSS Gent Gran PalamÃ³s;CSS Gent Gran PalamÃ³s;NULL;NULL
-CENTRES;44;Hospital de MatarÃ³;Hospital de MatarÃ³;NULL;NULL
-CENTRES;96;ABS;ABS;NULL;NULL
-CENTRES;97;privat Catalunya;privado Catalunya;NULL;NULL
-CENTRES;98;Altres paÃ¯sos;Otros paises;NULL;NULL
-CENTRES;99;Desconegut;Desconocido;NULL;NULL
-CENTRES;NULL;NULL;NULL;NULL;NULL
-CLARK;255;Desconegut;Desconocido;NULL;255
-CLARK;I;"I: Lesions que nomÃ©s comprometen lÂ´epidermis (melanoma in situ); no invasiu";"I: Lesiones que solo compromenten epidermis; no invasivo";NULL;NULL
-CLARK;II;"II: InvasiÃ³ de la dermis papilÂ·lar; no arriba a la interfÃ­cie dÃ¨rmica papilÂ·lar reticular";"II: InvasiÃ³n de la dermis papilar; no llega a la interfaz dÃ©rmica papilar reticular";NULL;NULL
-CLARK;III;III: La invasiÃ³ omple i expandeix la dermis papilÂ·lar, perÃ² no penetra la dermis reticular;III: La invasiÃ³n llena y expande la dermis papilar, pero no penetra dermis reticular;NULL;NULL
-CLARK;IV;IV: InvasiÃ³ de la dermis reticular, perÃ² no del teixit subcutani;IV: InvasiÃ³n de la dermis reticular, pero no del tejido subcutaneo;NULL;NULL
-CLARK;NULL;NULL;NULL;NULL;NULL
-CLARK;V;V: InvasiÃ³ a travÃ©s de la dermis reticular del teixit subcutani;V: InvasiÃ³n a travÃ©s de la dermis reticular del tejido subcutaneo;NULL;NULL
-COMITE;1;SÃ­;SÃ­;NULL;NULL
-COMITE;NULL;NULL;NULL;NULL;NULL
-COVID;0;No;No;NULL;NULL
-COVID;1;SÃ­;SÃ­;NULL;NULL
-COVID;NULL;NULL;NULL;NULL;NULL
-EGFR;0;Wildtype;Wildtype;NULL;NULL
-EGFR;1;Mutat;Mutado;NULL;NULL
-EGFR;254;Indeterminat;Indeterminado;NULL;NULL
-EGFR;255;Desconegut;Desconocido;NULL;NULL
-EGFR;NULL;NULL;NULL;NULL;NULL
-ESTADI;0;0;0;7, 8;NULL
-ESTADI;0a;0a;0a;7, 8;NULL
-ESTADI;0is;0is;0is;7, 8;NULL
-ESTADI;I;I;I;7, 8;NULL
-ESTADI;IA;IA;IA;7, 8;NULL
-ESTADI;IA1;IA1;IA1;7, 8;NULL
-ESTADI;IA2;IA2;IA2;7, 8;NULL
-ESTADI;IA3;IA3;IA3;7, 8;NULL
-ESTADI;IB;IB;IB;7, 8;NULL
-ESTADI;IB1;IB1;IB1;7, 8;NULL
-ESTADI;IB2;IB2;IB2;7, 8;NULL
-ESTADI;IC;IC;IC;7, 8;NULL
-ESTADI;II;II;II;7, 8;NULL
-ESTADI;IIA;IIA;IIA;7, 8;NULL
-ESTADI;IIA1;IIA1;IIA1;7, 8;NULL
-ESTADI;IIA2;IIA2;IIA2;7, 8;NULL
-ESTADI;IIB;IIB;IIB;7, 8;NULL
-ESTADI;IIC;IIC;IIC;7, 8;NULL
-ESTADI;III;III;III;7, 8;NULL
-ESTADI;IIIA;IIIA;IIIA;7, 8;NULL
-ESTADI;IIIA1;IIIA1;IIIA1;7, 8;NULL
-ESTADI;IIIA2;IIIA2;IIIA2;7, 8;NULL
-ESTADI;IIIB;IIIB;IIIB;7, 8;NULL
-ESTADI;IIIC;IIIC;IIIC;7, 8;NULL
-ESTADI;IIIC1;IIIC1;IIIC1;7, 8;NULL
-ESTADI;IIIC2;IIIC2;IIIC2;7, 8;NULL
-ESTADI;IIID;IIID;IIID;7, 8;NULL
-ESTADI;IV;IV;IV;7, 8;NULL
-ESTADI;IVA;IVA;IVA;7, 8;NULL
-ESTADI;IVB;IVB;IVB;7, 8;NULL
-ESTADI;IVC;IVC;IVC;7, 8;NULL
-ESTADI;NULL;NULL;NULL;NULL;NULL
-ESTADI;Ocult.;Ocult.;Ocult.;7, 8;NULL
-FIGO;255;Desconegut;Desconocido;NULL;255
-FIGO;0;0;0;NULL;NULL
-FIGO;I;I;I;NULL;NULL
-FIGO;IA;IA;IA;NULL;NULL
-FIGO;IA1;IA1;IA1;NULL;NULL
-FIGO;IA2;IA2;IA2;NULL;NULL
-FIGO;IA3;IA3;IA3;NULL;NULL
-FIGO;IB;IB;IB;NULL;NULL
-FIGO;IB1;IB1;IB1;NULL;NULL
-FIGO;IB2;IB2;IB2;NULL;NULL
-FIGO;IC;IC;IC;NULL;NULL
-FIGO;II;II;II;NULL;NULL
-FIGO;IIA;IIA;IIA;NULL;NULL
-FIGO;IIA1;IIA1;IIA1;NULL;NULL
-FIGO;IIA2;IIA2;IIA2;NULL;NULL
-FIGO;IIB;IIB;IIB;NULL;NULL
-FIGO;IIB1;IIB1;IIB1;NULL;NULL
-FIGO;IIB2;IIB2;IIB2;NULL;NULL
-FIGO;IIC;IIC;IIC;NULL;NULL
-FIGO;III;III;III;NULL;NULL
-FIGO;IIIA;IIIA;IIIA;NULL;NULL
-FIGO;IIIA1;IIIA1;IIIA1;NULL;NULL
-FIGO;IIIA1i;IIIA1i;IIIA1i;NULL;NULL
-FIGO;IIIA1ii;IIIA1ii;IIIA1ii;NULL;NULL
-FIGO;IIIA2;IIIA2;IIIA2;NULL;NULL
-FIGO;IIIB;IIIB;IIIB;NULL;NULL
-FIGO;IIIB1;IIIB1;IIIB1;NULL;NULL
-FIGO;IIIB2;IIIB2;IIIB2;NULL;NULL
-FIGO;IIIC;IIIC;IIIC;NULL;NULL
-FIGO;IIIC1;IIIC1;IIIC1;NULL;NULL
-FIGO;IIIC1i;IIIC1i;IIIC1i;NULL;NULL
-FIGO;IIIC1ii;IIIC1ii;IIIC1ii;NULL;NULL
-FIGO;IIIC2;IIIC2;IIIC2;NULL;NULL
-FIGO;IIIC2i;IIIC2i;IIIC2i;NULL;NULL
-FIGO;IIIC2ii;IIIC2ii;IIIC2ii;NULL;NULL
-FIGO;IV;IV;IV;NULL;NULL
-FIGO;IVA;IVA;IVA;NULL;NULL
-FIGO;IVB;IVB;IVB;NULL;NULL
-FIGO;IVC;IVC;IVC;NULL;NULL
-FIGO;NULL;NULL;NULL;NULL;NULL
-G_PN;0;Negatiu;Negativo;NULL;NULL
-G_PN;1;Positiu;Positivo;NULL;NULL
-G_PN;9;Desconegut;Desconocido;NULL;NULL
-G_PN;NULL;NULL;NULL;NULL;NULL
-G_SN;0;No;No;NULL;NULL
-G_SN;1;SÃ­;SÃ­;NULL;NULL
-G_SN;9;Desconegut;Desconocido;NULL;NULL
-G_SN;NULL;NULL;NULL;NULL;NULL
-GLEASON;1;1: 6 o menys (cÃ ncer de baix grau);1: 6 o menos (cÃ¡ncer de grado bajo);NULL;1
-GLEASON;2;2: 3 + 4 = 7 (cÃ ncer de mitjÃ  grau);2: 3 + 4 = 7 (cÃ¡ncer de grado medio);NULL;2
-GLEASON;3;3: 4 +3 = 7 (cÃ ncer de mitjÃ  grau);3: 4 +3 = 7 (cÃ¡ncer de grado medio);NULL;3
-GLEASON;4;4: 8 (cÃ ncer de grau alt);4: 8 (cÃ¡ncer de grado alto);NULL;4
-GLEASON;5;5: 9 a 10 (cÃ ncer de grau alt);5: 9 a 10 (cÃ¡ncer de grado alto);NULL;5
-GLEASON;255;Desconegut;Desconocido;NULL;255
-GLEASON;NULL;NULL;NULL;NULL;NULL
-GRAU_DIF;1;1: Ben diferenciat;1: Bien diferenciado;NULL;NULL
-GRAU_DIF;2;2: Moderadament diferenciat;2: Moderadamente diferenciado;NULL;NULL
-GRAU_DIF;3;3: Pobrament diferenciat;3: Pobremente diferenciado;NULL;NULL
-GRAU_DIF;4;4: Indiferenciat, anaplÃ stic;4: Indiferenciado, anaplÃ¡stico;NULL;NULL
-GRAU_DIF;5;"5: CÃ¨lÂ·lula T; precursor T";"5: CÃ©lula T; precursor T";NULL;NULL
-GRAU_DIF;6;"6: CÃ¨lÂ·lula B, Pre-B; precursor B";"6: CÃ©lula B, Pre-B; precursor B";NULL;NULL
-GRAU_DIF;7;"7: CÃ¨lÂ·lula nulÂ·la; No T i no B";"7: CÃ©lula nula; No T y no B";NULL;NULL
-GRAU_DIF;8;8: CÃ¨lÂ·lules NK  (cÃ¨lÂ·lula assassina natural);8: CÃ©lulas NK (cÃ©lula asesina natural);NULL;NULL
-GRAU_DIF;9;9: No especificat;9: No especificado;NULL;NULL
-GRAU_DIF;NULL;NULL;NULL;NULL;NULL
-GRAU_SNC;I;I;I;NULL;NULL
-GRAU_SNC;II;II;II;NULL;NULL
-GRAU_SNC;III;III;III;NULL;NULL
-GRAU_SNC;IV;IV;IV;NULL;NULL
-GRAU_SNC;NULL;NULL;NULL;NULL;NULL
-GRAU_TNE;1;G1: Baix grau;G1: Grado bajo;NULL;1
-GRAU_TNE;2;G2: Grau intermedi;G2: Grado intermedio;NULL;2
-GRAU_TNE;3;G3: Alt grau;G3: Grado alto;NULL;3
-GRAU_TNE;255;Desconegut;Desconocido;NULL;255
-GRAU_TNE;NULL;NULL;NULL;NULL;NULL
-GRAU_URO;3;Baix grau;Grado bajo;NULL;NULL
-GRAU_URO;4;Indeterminat o desconegut;Indeterminado o desconocido;NULL;NULL
-GRAU_URO;5;Alt grau;Grado alto;NULL;NULL
-GRAU_URO;NULL;NULL;NULL;NULL;NULL
-H_PYLORI;0;Negatiu;Negativo;NULL;NULL
-H_PYLORI;1;Positiu;Positivo;NULL;NULL
-H_PYLORI;255;Desconegut o indeterminat;Desconocido o indeterminado;NULL;NULL
-H_PYLORI;NULL;NULL;NULL;NULL;NULL
-HER2;NULL;NULL;NULL;NULL;1
-HER2;0;Negatiu;Negativo;NULL;2
-HER2;1;Positiu;Positivo;NULL;3
-HER2;254;Indeterminat;Indeterminado;NULL;6
-HER2;255;Desconegut;Desconocido;NULL;7
-IPI;0;0;0;NULL;0
-IPI;1;1;1;NULL;1
-IPI;2;2;2;NULL;2
-IPI;3;3;3;NULL;3
-IPI;4;4;4;NULL;4
-IPI;5;5;5;NULL;5
-IPI;6;6;6;NULL;6
-IPI;7;7;7;NULL;7
-IPI;8;8;8;NULL;8
-IPI;9;9;9;NULL;9
-IPI;10;10;10;NULL;10
-IPI;11;11;11;NULL;10
-IPI;NULL;NULL;NULL;NULL;NULL
-IPSS;0;0 Baix risc;0 Bajo riesgo;NULL;NULL
-IPSS;5;0.5 - 1 Risc intermig - 1;0.5 - 1 Riesgo intermedio - 1;NULL;NULL
-IPSS;10;1.5 - 2 Risc intermig - 2;1.5 - 2 Riesgo intermedio - 2;NULL;NULL
-IPSS;20;>2 Alt risc;>2 Alto riesgo;NULL;NULL
-IPSS;NULL;NULL;NULL;NULL;NULL
-IPSS_MF;0;0: Baix Risc;0: Riesgo bajo;NULL;NULL
-IPSS_MF;1;1: Risc intermig 1;1: Riesgo intermedio 1;NULL;NULL
-IPSS_MF;2;2: Risc intermig 2;2: Riesgo intermedio 2;NULL;NULL
-IPSS_MF;3;>=3: Alt risc;>=3: Riesgo alto;NULL;NULL
-IPSS_MF;NULL;NULL;NULL;NULL;NULL
-IPSS_R;255;Desconegut;Desconocido;NULL;255
-IPSS_R;1;Risc molt baix;Riesgo muy bajo;NULL;NULL
-IPSS_R;2;Risc baix;Riesgo bajo;NULL;NULL
-IPSS_R;3;Risc intermedi;Riesgo intermedio;NULL;NULL
-IPSS_R;4;Risc alt;Riesgo alto;NULL;NULL
-IPSS_R;5;Risc molt alt;Riesgo muy alto;NULL;NULL
-IPSS_R;NULL;NULL;NULL;NULL;NULL
-ISS;I;I: Beta-2-microglobulina inferior a 3,5 mg/L i albÃºmina igual o superior a 3,5 g/dL;I: Beta-2-microglobulina inferior a 3,5 mg/L i albÃºmina igual o superior a 3,5 g/dL;NULL;NULL
-ISS;II;II: No compleix criteris d'estadiatge I o III;II: No cumple criterios de estadiaje I o III;NULL;NULL
-ISS;III;III: Beta-2-microglublina superior a 5,5 mg/L;III: Beta-2-microglublina superior a 5,5 mg/L;NULL;NULL
-ISS;NULL;NULL;NULL;NULL;NULL
-JAK2;0;Negatiu;Negativo;NULL;NULL
-JAK2;1;Positiu;Positivo;NULL;NULL
-JAK2;255;Desconegut o indeterminat;Desconocido o indeterminado;NULL;NULL
-JAK2;NULL;NULL;NULL;NULL;NULL
-KI67;NULL;NULL;NULL;NULL;-1
-KI67;0;Negatiu;Negativo;NULL;0
-KI67;1;1%-9%;1%;NULL;1
-KI67;10;10-19%;10-19%;NULL;10
-KI67;20;20-29%;20-29%;NULL;20
-KI67;30;30-39%;30-39%;NULL;30
-KI67;40;40-49%;40-49%;NULL;40
-KI67;50;50-59%;50-59%;NULL;50
-KI67;60;60-69%;60-69%;NULL;60
-KI67;70;70-79%;70-79%;NULL;70
-KI67;80;80-89%;80-89%;NULL;80
-KI67;90;90-100%;90-100%;NULL;90
-KI67;100;Positiu;Positivo;NULL;100
-KI67;254;Indeterminat;Indeterminado;NULL;254
-KI67;255;Desconegut;Desconocido;NULL;255
-KRAS;0;Wildtype;Wildtype;NULL;NULL
-KRAS;1;Mutat;Mutado;NULL;NULL
-KRAS;254;Indeterminat;Indeterminado;NULL;NULL
-KRAS;255;Desconegut;Desconocido;NULL;NULL
-KRAS;NULL;NULL;NULL;NULL;NULL
-LAT;1;Dreta;Derecha;NULL;NULL
-LAT;2;Esquerra;Izquierda;NULL;NULL
-LAT;3;Unilateral SAI;Unilateral SAI;NULL;NULL
-LAT;4;Bilateral;Bilateral;NULL;NULL
-LAT;NULL;NULL;NULL;NULL;NULL
-M;0;0;0;7, 8;NULL
-M;1;1;1;7, 8;NULL
-M;1a;1a;1a;7, 8;NULL
-M;1b;1b;1b;7, 8;NULL
-M;1c;1c;1c;7, 8;NULL
-M;1d;1d;1d;7;NULL
-M;1e;1e;1e;7;NULL
-M;NULL;NULL;NULL;NULL;NULL
-M;X;X;X;NULL;NULL
-METILAT;1;Metilat;Metilato;NULL;NULL
-METILAT;2;No Metilat;No Metilato;NULL;NULL
-METILAT;9;Desconegut;Desconocido;NULL;NULL
-METILAT;NULL;NULL;NULL;NULL;NULL
-METODE_DX;1;1 - DiagnÃ²stic clÃ­nic;1 - DiagnÃ³stico clÃ­nico;NULL;NULL
-METODE_DX;2;2 - InvestigaciÃ³ clÃ­nica;2 - InvestigaciÃ³n clÃ­nica;NULL;NULL
-METODE_DX;4;4 - Tests inmunolÃ²gics i/o bioquÃ­mics especÃ­fics;4 - Tests inmunolÃ³gicos y/o bioquÃ­micos especÃ­ficos;NULL;NULL
-METODE_DX;5;5 - Citologia;5 - CitologÃ­a;NULL;NULL
-METODE_DX;6;6 - BiÃ²psia de metÃ stasi;6 - Biopsia de metÃ¡stasis;NULL;NULL
-METODE_DX;7;7 - BiÃ²psia de tumor principal;7 - Biopsia de tumor principal;NULL;NULL
-METODE_DX;8;8 - Marcadors moleculars;8 - Marcadores moleculares;NULL;NULL
-METODE_DX;9;9 - Desconegut;9 - Desconocido;NULL;NULL
-METODE_DX;NULL;NULL;NULL;NULL;NULL
-MPL;0;Negatiu;Negativo;NULL;NULL
-MPL;1;Positiu;Positivo;NULL;NULL
-MPL;255;Desconegut o indeterminat;Desconocido o indeterminado;NULL;NULL
-MPL;NULL;NULL;NULL;NULL;NULL
-N;0;0;0;7, 8;NULL
-N;1;1;1;7, 8;NULL
-N;2;2;2;7, 8;NULL
-N;3;3;3;7, 8;NULL
-N;4;4;4;7, 8;NULL
-N;+;+;+;NULL;NULL
-N;1a;1a;1a;7, 8;NULL
-N;1a(sn);1a(sn);1a(sn);8;NULL
-N;1b;1b;1b;7, 8;NULL
-N;1c;1c;1c;7, 8;NULL
-N;1mi;1mi;1mi;7;NULL
-N;2a;2a;2a;7, 8;NULL
-N;2b;2b;2b;7, 8;NULL
-N;2c;2c;2c;7, 8;NULL
-N;3a;3a;3a;7, 8;NULL
-N;3b;3b;3b;7, 8;NULL
-N;3c;3c;3c;7, 8;NULL
-N;4a;4a;4a;8;NULL
-N;4b;4b;4b;8;NULL
-N;NULL;NULL;NULL;NULL;NULL
-N;X;X;X;7, 8;NULL
-PM_ENDOMETRI;254;Indeterminat;Indeterminado;NULL;254
-PM_ENDOMETRI;255;Desconegut;Desconocido;NULL;255
-PM_ENDOMETRI;0;Wildtype;Wildtype;NULL;NULL
-PM_ENDOMETRI;1;Mutat;Mutado;NULL;NULL
-PM_ENDOMETRI;2;Hipermutat;Hipermutado;NULL;NULL
-PM_ENDOMETRI;3;Ultramutat;Ultramutado;NULL;NULL
-PM_ENDOMETRI;NULL;NULL;NULL;NULL;NULL
-QUE_COMITE;1;PulmÃ³;PulmÃ³n;NULL;NULL
-QUE_COMITE;2;Digestiu;Digestivo;NULL;NULL
-QUE_COMITE;3;Mama;Mama;NULL;NULL
-QUE_COMITE;4;Neuro-onco;Neuro-onco;NULL;NULL
-QUE_COMITE;5;P. Limfoide;P. Limfoide;NULL;NULL
-QUE_COMITE;6;P.Mieloide;P.Mieloide;NULL;NULL
-QUE_COMITE;7;Pell i melanoma;Piel y melanoma;NULL;NULL
-QUE_COMITE;8;Cap i Coll;Cabeza y cuello;NULL;NULL
-QUE_COMITE;9;UrolÃ²gics;UrolÃ³gicos;NULL;NULL
-QUE_COMITE;10;GinecolÃ²gics;GinecolÃ³gicos;NULL;NULL
-QUE_COMITE;11;EndocrÃ­;Endocrino;NULL;NULL
-QUE_COMITE;12;HepatopancreÃ ticbiliar;HepatopancreÃ¡ticobiliar;NULL;NULL
-QUE_COMITE;13;EsofagogÃ strics;EsofagogÃ stricos;NULL;NULL
-QUE_COMITE;14;Dolor;Dolor;NULL;NULL
-QUE_COMITE;15;Mieloma;Mieloma;NULL;NULL
-QUE_COMITE;16;Oncologia de precisiÃ³;OncologÃ­a de precisiÃ³n;NULL;NULL
-QUE_COMITE;17;Colorectal;Colorectal;NULL;NULL
-QUE_COMITE;NULL;NULL;NULL;NULL;NULL
-RAI;0;0: Linfocitosis aislada;0: Linfocitosis aislada;NULL;NULL
-RAI;I;I: Linfocitosis, adenopatÃ­es;I: Linfocitosis, adenopatÃ­as;NULL;NULL
-RAI;II;II: Linfocitosis, esplen o hepatomegalia;II: Linfocitosis, espleno o hepatomegalia;NULL;NULL
-RAI;III;III: Linfocitosis, anemia (Hb < 11 g/dL);III: Linfocitosis, anemia (Hb < 11 g/dL);NULL;NULL
-RAI;IV;IV: Linfocitosis, plaquetopenia (<100.000/mm3);IV: Linfocitosis, plaquetopenia (<100.000/mm3);NULL;NULL
-RAI;NULL;NULL;NULL;NULL;NULL
-RAS;0;Wildtype;Wildtype;NULL;NULL
-RAS;1;Mutat;Mutado;NULL;NULL
-RAS;254;Indeterminat;Indeterminado;NULL;NULL
-RAS;255;Desconegut;Desconocido;NULL;NULL
-RAS;NULL;NULL;NULL;NULL;NULL
-RECEP_ESTROG;NULL;NULL;NULL;NULL;-1
-RECEP_ESTROG;0;Negatiu;Negativo;NULL;0
-RECEP_ESTROG;1;1%;1%;NULL;1
-RECEP_ESTROG;2;2%;2%;NULL;2
-RECEP_ESTROG;3;3%;3%;NULL;3
-RECEP_ESTROG;4;4%;4%;NULL;4
-RECEP_ESTROG;5;5%;5%;NULL;5
-RECEP_ESTROG;6;6%;6%;NULL;6
-RECEP_ESTROG;7;7%;7%;NULL;7
-RECEP_ESTROG;8;8%;8%;NULL;8
-RECEP_ESTROG;9;9%;9%;NULL;9
-RECEP_ESTROG;10;10-19%;10-19%;NULL;10
-RECEP_ESTROG;20;20-29%;20-29%;NULL;20
-RECEP_ESTROG;30;30-39%;30-39%;NULL;30
-RECEP_ESTROG;40;40-49%;40-49%;NULL;40
-RECEP_ESTROG;50;50-59%;50-59%;NULL;50
-RECEP_ESTROG;60;60-69%;60-69%;NULL;60
-RECEP_ESTROG;70;70-79%;70-79%;NULL;70
-RECEP_ESTROG;80;80-89%;80-89%;NULL;80
-RECEP_ESTROG;90;90-100%;90-100%;NULL;90
-RECEP_ESTROG;100;Positiu;Positivo;NULL;100
-RECEP_ESTROG;254;Indeterminat;Indeterminado;NULL;254
-RECEP_ESTROG;255;Desconegut;Desconocido;NULL;255
-RECEP_PROGEST;NULL;NULL;NULL;NULL;-1
-RECEP_PROGEST;0;Negatiu;Negativo;NULL;0
-RECEP_PROGEST;1;1%;1%;NULL;1
-RECEP_PROGEST;2;2%;2%;NULL;2
-RECEP_PROGEST;3;3%;3%;NULL;3
-RECEP_PROGEST;4;4%;4%;NULL;4
-RECEP_PROGEST;5;5%;5%;NULL;5
-RECEP_PROGEST;6;6%;6%;NULL;6
-RECEP_PROGEST;7;7%;7%;NULL;7
-RECEP_PROGEST;8;8%;8%;NULL;8
-RECEP_PROGEST;9;9%;9%;NULL;9
-RECEP_PROGEST;10;10-19%;10-19%;NULL;10
-RECEP_PROGEST;20;20-29%;20-29%;NULL;20
-RECEP_PROGEST;30;30-39%;30-39%;NULL;30
-RECEP_PROGEST;40;40-49%;40-49%;NULL;40
-RECEP_PROGEST;50;50-59%;50-59%;NULL;50
-RECEP_PROGEST;60;60-69%;60-69%;NULL;60
-RECEP_PROGEST;70;70-79%;70-79%;NULL;70
-RECEP_PROGEST;80;80-89%;80-89%;NULL;80
-RECEP_PROGEST;90;90-100%;90-100%;NULL;90
-RECEP_PROGEST;100;Positiu;Positivo;NULL;100
-RECEP_PROGEST;254;Indeterminat;Indeterminado;NULL;254
-RECEP_PROGEST;255;Desconegut;Desconocido;NULL;255
-RISC_PV;0;0: Baix Risc;0: Riesgo bajo;NULL;NULL
-RISC_PV;1;1: Alt Risc;1: Riesgo alto;NULL;NULL
-RISC_PV;NULL;NULL;NULL;NULL;NULL
-RISC_TE;0;0: Baix Risc;0: Riesgo bajo;NULL;NULL
-RISC_TE;1;1: Alt Risc;1: Riesgo alto;NULL;NULL
-RISC_TE;NULL;NULL;NULL;NULL;NULL
-SEXE;D;Dona;Mujer;NULL;NULL
-SEXE;H;Home;Hombre;NULL;NULL
-SEXE;NULL;NULL;NULL;NULL;NULL
-SEXE;T;Trans;Trans;NULL;NULL
-SOKAL;0;<0.8: Baix risc;<0.8: Riesgo bajo;NULL;NULL
-SOKAL;1;0.8-1.2: Risc intermig;0.8-1.2: Riesgo intermedio;NULL;NULL
-SOKAL;2;>1.2: Alt risc;>1.2: Riesgo alto;NULL;NULL
-SOKAL;NULL;NULL;NULL;NULL;NULL
-T;0;0;0;7, 8;NULL
-T;1;1;1;7, 8;NULL
-T;2;2;2;7, 8;NULL
-T;3;3;3;7, 8;NULL
-T;4;4;4;7, 8;NULL
-T;1a;1a;1a;7, 8;NULL
-T;1a1;1a1;1a1;7, 8;NULL
-T;1a2;1a2;1a2;7, 8;NULL
-T;1b;1b;1b;7, 8;NULL
-T;1b1;1b1;1b1;7, 8;NULL
-T;1b2;1b2;1b2;7, 8;NULL
-T;1c;1c;1c;7, 8;NULL
-T;1c1;1c1;1c1;8;NULL
-T;1c2;1c2;1c2;8;NULL
-T;1c3;1c3;1c3;8;NULL
-T;1d;1d;1d;7, 8;NULL
-T;1mi;1mi;1mi;7, 8;NULL
-T;2a;2a;2a;7, 8;NULL
-T;2a1;2a1;2a1;7, 8;NULL
-T;2a2;2a2;2a2;7, 8;NULL
-T;2b;2b;2b;7, 8;NULL
-T;2c;2c;2c;7, 8;NULL
-T;2d;2d;2d;7, 8;NULL
-T;3a;3a;3a;7, 8;NULL
-T;3a,b;3a,b;3a,b;7;NULL
-T;3b;3b;3b;7, 8;NULL
-T;3c;3c;3c;7, 8;NULL
-T;3c,d;3c,d;3c,d;7;NULL
-T;3d;3d;3d;7, 8;NULL
-T;3e;3e;3e;7;NULL
-T;4a;4a;4a;7, 8;NULL
-T;4b;4b;4b;7, 8;NULL
-T;4c;4c;4c;7, 8;NULL
-T;4d;4d;4d;7, 8;NULL
-T;4e;4e;4e;7;NULL
-T;a;a;a;7, 8;NULL
-T;is;is;is;7, 8;NULL
-T;is(LAMN);is(LAMN);is(LAMN);7, 8;NULL
-T;ispd;ispd;ispd;7, 8;NULL
-T;ispu;ispu;ispu;7, 8;NULL
-T;NULL;NULL;NULL;NULL;NULL
-T;X;X;X;7, 8;NULL
-VACUNA;0;No vacunat;No vacunado;NULL;NULL
-VACUNA;1;Pfizer;Pfizer;NULL;NULL
-VACUNA;2;Moderna;Moderna;NULL;NULL
-VACUNA;3;Astra-Zeneca;Astra-Zeneca;NULL;NULL
-VACUNA;4;Jannsen;Jannsen;NULL;NULL
-VACUNA;5;Hipra;Hipra;NULL;NULL
-VACUNA;8;Altres;Otras;NULL;NULL
-VACUNA;9;Desconeguda;Desconocida;NULL;NULL
-VACUNA;NULL;NULL;NULL;NULL;NULL
-VPH;0;Negatiu;Negativo;NULL;NULL
-VPH;1;Positiu;Positivo;NULL;NULL
-VPH;9;Desconegut;Desconocido;NULL;NULL
-VPH;NULL;NULL;NULL;NULL;NULL
+rowID;ltum;categ;valor;descr;descrES;edicio;ordre
+53;;CLARK;;;;;
+54;;AC;;;;;
+55;;FIGO;;;;;
+56;;GLEASON;;;;;
+57;;CLARK;I;I: Lesions que només comprometen l’epidermis (melanoma in situ), no invasiu;I: Lesiones que solo compromenten epidermis, no invasivo;;
+58;;CLARK;II;II: Invasió de la dermis papil·lar, no arriba a la interfície dèrmica papil·lar reticular;II: Invasión de la dermis papilar, no llega a la interfaz dérmica papilar reticular;;
+59;;CLARK;III;III: La invasió omple i expandeix la dermis papil·lar, però no penetra la dermis reticular;III: La invasión llena y expande la dermis papilar, pero no penetra dermis reticular;;
+60;;CLARK;IV;IV: Invasió de la dermis reticular, però no del teixit subcutani;IV: Invasión de la dermis reticular, pero no del tejido subcutaneo;;
+61;;CLARK;V;V: Invasió a través de la dermis reticular del teixit subcutani;V: Invasión a través de la dermis reticular del tejido subcutaneo;;
+64;;AC;A;A: No infiltra a la muscular;A: No infiltra a la muscular;;
+65;;AC;B1;B1: No infiltra serosa ni grassa;B1: No infiltra serosa ni grasa;;
+66;;AC;B2;B2: Infiltra serosa o grassa perirrectal;B2: Infiltra serosa o grasa perirrectal;;
+67;;AC;B3;B3: Afecta òrgans veïns;B3: Afecta órganos vecinos;;
+68;;AC;C1;C1: A, B1 amb afectació de menys de 4 ganglis;C1: A, B1 con afectación de menos de 4 ganglios;;
+69;;AC;C2;C2: A, B1, B2 amb afectació de 4 o més ganglis;C2: A, B1, B2 con afectación de 4 o más ganglios;;
+70;;AC;C3;C3: A, B1, B2, B3 amb afectació de ganglis mesentèrics;C3: A, B1, B2, B3 con afectación de ganglios mesentéricos;;
+71;;AC;D;D: Metàstasi a distància;D: Metástasis a distancia;;
+72;;AC;B;B: Infiltra a la muscular però no als ganglis;B: Infiltra a la muscular pero no a los ganglios;;
+73;;AC;C;C: Afectació ganglionar;C: Afectación ganglionar;;
+77;;FIGO;0;0;0;;
+78;;FIGO;I;I;I;;
+79;;FIGO;IA;IA;IA;;
+80;;FIGO;IA1;IA1;IA1;;
+81;;FIGO;IA2;IA2;IA2;;
+82;;FIGO;IB;IB;IB;;
+83;;FIGO;IB1;IB1;IB1;;
+84;;FIGO;IB2;IB2;IB2;;
+85;;FIGO;IC;IC;IC;;
+86;;FIGO;II;II;II;;
+87;;FIGO;IIA;IIA;IIA;;
+88;;FIGO;IIA1;IIA1;IIA1;;
+89;;FIGO;IIA2;IIA2;IIA2;;
+90;;FIGO;IIB;IIB;IIB;;
+91;;FIGO;IIB1;IIB1;IIB1;;
+92;;FIGO;IIB2;IIB2;IIB2;;
+93;;FIGO;IIC;IIC;IIC;;
+94;;FIGO;III;III;III;;
+95;;FIGO;IIIA;IIIA;IIIA;;
+96;;FIGO;IIIA1i;IIIA1i;IIIA1i;;
+98;;GLEASON;1;1: 6 o menys (càncer de baix grau);1: 6 o menos (cáncer de grado bajo);;1
+99;;GLEASON;2;2: 3 + 4 = 7 (càncer de mitjà grau);2: 3 + 4 = 7 (cáncer de grado medio);;2
+100;;GLEASON;3;3: 4 +3 = 7 (càncer de mitjà grau);3: 4 +3 = 7 (cáncer de grado medio);;3
+101;;GLEASON;4;4: 8 (càncer de grau alt);4: 8 (cáncer de grado alto);;4
+102;;GLEASON;5;5: 9 a 10 (càncer de grau alt);5: 9 a 10 (cáncer de grado alto);;5
+110;;T;0;0;0;7, 8;
+111;;T;1;1;1;7, 8;
+112;;T;1a;1a;1a;7, 8;
+114;;T;1a1;1a1;1a1;7, 8;
+115;;T;1a2;1a2;1a2;7, 8;
+116;;T;1b;1b;1b;7, 8;
+117;;T;1b1;1b1;1b1;7, 8;
+118;;T;1b2;1b2;1b2;7, 8;
+119;;T;1c;1c;1c;7, 8;
+120;;T;1c1;1c1;1c1;8;
+121;;T;1c2;1c2;1c2;8;
+122;;T;1c3;1c3;1c3;8;
+123;;T;1d;1d;1d;7, 8;
+124;;T;1mi;1mi;1mi;7, 8;
+125;;T;2;2;2;7, 8;
+126;;T;2a;2a;2a;7, 8;
+127;;T;2a1;2a1;2a1;7, 8;
+128;;T;2a2;2a2;2a2;7, 8;
+129;;T;2b;2b;2b;7, 8;
+130;;T;2c;2c;2c;7, 8;
+131;;T;2d;2d;2d;7, 8;
+132;;T;3;3;3;7, 8;
+133;;T;3a;3a;3a;7, 8;
+134;;T;3a,b;3a,b;3a,b;7;
+135;;T;3b;3b;3b;7, 8;
+136;;T;3c;3c;3c;7, 8;
+137;;T;3c,d;3c,d;3c,d;7;
+138;;T;3d;3d;3d;7, 8;
+139;;T;3e;3e;3e;7;
+140;;T;4;4;4;7, 8;
+141;;T;4a;4a;4a;7, 8;
+142;;T;4b;4b;4b;7, 8;
+143;;T;4c;4c;4c;7, 8;
+144;;T;4d;4d;4d;7, 8;
+145;;T;4e;4e;4e;7;
+146;;T;a;a;a;7, 8;
+147;;T;is;is;is;7, 8;
+148;;T;is(LAMN);is(LAMN);is(LAMN);7, 8;
+149;;T;ispd;ispd;ispd;7, 8;
+150;;T;ispu;ispu;ispu;7, 8;
+151;;T;X;X;X;7, 8;
+153;;N;0;0;0;7, 8;
+154;;N;1;1;1;7, 8;
+155;;N;1a;1a;1a;7, 8;
+157;;N;1b;1b;1b;7, 8;
+158;;N;1c;1c;1c;7, 8;
+159;;N;1mi;1mi;1mi;7;
+160;;N;2;2;2;7, 8;
+161;;N;2a;2a;2a;7, 8;
+162;;N;2b;2b;2b;7, 8;
+163;;N;2c;2c;2c;7, 8;
+164;;N;3;3;3;7, 8;
+165;;N;3a;3a;3a;7, 8;
+166;;N;3b;3b;3b;7, 8;
+167;;N;3c;3c;3c;7, 8;
+168;;N;4;4;4;7, 8;
+169;;N;X;X;X;7, 8;
+171;;M;0;0;0;7, 8;
+172;;M;1;1;1;7, 8;
+173;;M;1a;1a;1a;7, 8;
+174;;M;1b;1b;1b;7, 8;
+175;;M;1c;1c;1c;7, 8;
+176;;M;1d;1d;1d;7;
+177;;M;1e;1e;1e;7;
+179;;ESTADI;0;0;0;7, 8;
+180;;ESTADI;0a;0a;0a;7, 8;
+181;;ESTADI;0is;0is;0is;7, 8;
+182;;ESTADI;I;I;I;7, 8;
+183;;ESTADI;IA;IA;IA;7, 8;
+184;;ESTADI;IA1;IA1;IA1;7, 8;
+185;;ESTADI;IA2;IA2;IA2;7, 8;
+186;;ESTADI;IB;IB;IB;7, 8;
+187;;ESTADI;IB1;IB1;IB1;7, 8;
+188;;ESTADI;IB2;IB2;IB2;7, 8;
+189;;ESTADI;IC;IC;IC;7, 8;
+190;;ESTADI;II;II;II;7, 8;
+191;;ESTADI;IIA;IIA;IIA;7, 8;
+192;;ESTADI;IIA1;IIA1;IIA1;7, 8;
+193;;ESTADI;IIA2;IIA2;IIA2;7, 8;
+194;;ESTADI;IIB;IIB;IIB;7, 8;
+195;;ESTADI;IIC;IIC;IIC;7, 8;
+196;;ESTADI;III;III;III;7, 8;
+197;;ESTADI;IIIA;IIIA;IIIA;7, 8;
+198;;ESTADI;IIIB;IIIB;IIIB;7, 8;
+199;;ESTADI;IIIC;IIIC;IIIC;7, 8;
+200;;ESTADI;IV;IV;IV;7, 8;
+201;;ESTADI;IVA;IVA;IVA;7, 8;
+202;;ESTADI;IVB;IVB;IVB;7, 8;
+203;;ESTADI;IVC;IVC;IVC;7, 8;
+204;;ESTADI;Ocult.;Ocult.;Ocult.;7, 8;
+205;;ESTADI;IA3;IA3;IA3;7, 8;
+206;;ESTADI;IIIC1;IIIC1;IIIC1;7, 8;
+207;;ESTADI;IIIC2;IIIC2;IIIC2;7, 8;
+208;;ESTADI;IIID;IIID;IIID;7, 8;
+209;;ESTADI;IIIA1;IIIA1;IIIA1;7, 8;
+210;;ESTADI;IIIA2;IIIA2;IIIA2;7, 8;
+212;;N;1a(sn);1a(sn);1a(sn);8;
+213;;N;4a;4a;4a;8;
+214;;N;4b;4b;4b;8;
+219;;T;;;;;
+220;;N;;;;;
+221;;M;;;;;
+223;;ESTADI;;;;;
+224;;FIGO;IIIA1ii;IIIA1ii;IIIA1ii;;
+1219;;BRESLOW;;;;;
+1220;;BRESLOW;I;I: <= 1mm;I: <= 1mm;;
+1221;;BRESLOW;II;II: >1mm - 2mm;II: >1mm - 2mm;;
+1222;;BRESLOW;III;III: >2mm - 4mm;III: >2mm - 4mm;;
+1223;;BRESLOW;IV;IV: > 4mm;IV: > 4mm;;
+1225;;FIGO;IIIB;IIIB;IIIB;;
+1226;;FIGO;IIIC;IIIC;IIIC;;
+1227;;FIGO;IIIC1;IIIC1;IIIC1;;
+1228;;FIGO;IIIC2;IIIC2;IIIC2;;
+1229;;FIGO;IV;IV;IV;;
+1230;;FIGO;IVA;IVA;IVA;;
+1231;;FIGO;IVB;IVB;IVB;;
+1233;;GRAU_DIF;;;;;
+1234;;GRAU_DIF;1;1: Ben diferenciat;1: Bien diferenciado;;
+1235;;GRAU_DIF;2;2: Moderadament diferenciat;2: Moderadamente diferenciado;;
+1236;;GRAU_DIF;3;3: Pobrament diferenciat;3: Pobremente diferenciado;;
+1237;;GRAU_DIF;4;4: Indiferenciat, anaplàstic;4: Indiferenciado, anaplástico;;
+1238;;GRAU_DIF;5;5: Cèl·lula T, precursor T;5: Célula T, precursor T;;
+1239;;GRAU_DIF;6;6: Cèl·lula B, Pre-B, precursor B;6: Célula B, Pre-B, precursor B;;
+1240;;GRAU_DIF;7;7: Cèl·lula nul·la, No T i no B;7: Célula nula, No T y no B;;
+1241;;GRAU_DIF;8;8: Cèl·lules NK  (cèl·lula assassina natural);8: Células NK (célula asesina natural);;
+1243;;ARBOR_E;I;I: Afectació d’una sola regió ganglionar;I: Afectación de una sola región ganglionar;;
+1244;;ARBOR_E;II;II: Afectació de ? 2 regions ganglionars del mateix costat del diafragma;II: Afectación de ? 2 regiones ganglionares del mismo lado del diafragma;;
+1245;;ARBOR_E;III;III: Afectació de regions ganglionars als dos costats del diafragma;III: Afectación de regiones ganglionares a ambos lados del diafragma;;
+1246;;ARBOR_E;III1;III1: Amb o sense nòduls esplènics, hil·liars, celíacs o portals;III1: Con o sin nódulos esplénicos, hiliares, celíacos o portales;;
+1247;;ARBOR_E;III2;III2: Amb nòduls paraaòrtics, ilíacs o mesentèrics;III2: Con  nódulos paraaórticos, ilíacos o mesentéricos;;
+1248;;ARBOR_E;IV;IV: Amb llocs extraganglionars més enllà dels designats en E;IV: Con lugares extraganglionares más allá de los designados en E;;
+1249;;ARBOR_N;A;A: Sense simptomes;A: Sin síntomas;;
+1250;;ARBOR_N;B;B: Febre, sudoració profusa o pèrdua de pes;B: Fiebre, soduración profusa o pérdida de peso;;
+1251;;ARBOR_E;IIBulky;IIBulky: Massa nodal única >10cm o >1/3 d'ample del mediastí;IIBulky: Masa nodal única >10cm o >1/3 de ancho del mediastino;;
+1252;;ARBOR_E;IE;IE: Afectació d’un lloc extranodal contigu al lloc ganglionar afectat;IE: Afectación de un lugar extranodal contiguo al lugar ganglionar afectado;;
+1255;;ARBOR_E;;;;;
+1256;;ARBOR_N;;;;;
+1257;;ARBOR_E;IIE;IIE: Afectació d’un òrgan i ? 1 regió ganglionar del mateix costat del diafragma;IIE: Afectación de un órgano y ? 1 región ganglionar del mismo lado del diafragma;;
+2243;;N;+;+;+;;
+2248;;M;X;X;X;;
+2249;;GRAU_SNC;;;;;
+2250;;GRAU_URO;;;;;
+2251;;GRAU_SNC;1;1;1;;
+2252;;GRAU_SNC;2;2;2;;
+2253;;GRAU_SNC;3;3;3;;
+2254;;GRAU_SNC;4;4;4;;
+2257;;GRAU_URO;3;Baix grau;Grado bajo;;
+2258;;GRAU_URO;4;Indeterminat o desconegut;Indeterminado o desconocido;;
+2259;;GRAU_URO;5;Alt grau;Grado alto;;
+2260;;GRAU_DIF;9;Desconegut;Desconocido;;
+3262;;ISS;I;I: Beta-2-microglobulina inferior a 3,5 mg/L i albúmina igual o superior a 3,5 g/dL;I: Beta-2-microglobulina inferior a 3,5 mg/L i albúmina igual o superior a 3,5 g/dL;;
+3263;;ISS;II;II: No compleix criteris d'estadiatge I o III;II: No cumple criterios de estadiaje I o III;;
+3264;;ISS;III;III: Beta-2-microglublina superior a 5,5 mg/L;III: Beta-2-microglublina superior a 5,5 mg/L;;
+3265;;RAI;0;0: Linfocitosis aislada;0: Linfocitosis aislada;;
+3266;;RAI;I;I: Linfocitosis, adenopatíes;I: Linfocitosis, adenopatías;;
+3267;;RAI;II;II: Linfocitosis, esplen o hepatomegalia;II: Linfocitosis, espleno o hepatomegalia;;
+3268;;RAI;III;III: Linfocitosis, anemia (Hb < 11 g/dL);III: Linfocitosis, anemia (Hb < 11 g/dL);;
+3269;;RAI;IV;IV: Linfocitosis, plaquetopenia (<100.000/mm3);IV: Linfocitosis, plaquetopenia (<100.000/mm3);;
+3270;;ISS;;;;;
+3271;;RAI;;;;;
+3272;;BINET;;;;;
+3273;;BINET;A;A: Ni anèmia (Hb<11 g/dL) ni plaquetopènia (<100x10^9/L). Afectació de <3 àrees ganglionars;A: Ni anemia (Hb<11 g/dL) ni plaquetopenia (<100x10^9/L). Afectación de <3 áreas ganglionares;;
+3274;;BINET;B;B: Ni anèmia ni plaquetopènia. Afectació de >=3 àrees ganglionars;B: Ni anemia ni plaquetopenia. Afectación de >=3 áreas ganglionares;;
+3275;;BINET;C;C: Anèmia i/o plaquetopènia +/- afectació d'una o més àrees ganglionars;C: Anemia y/o plaquetopenia +/- afectación de una o más áreas ganglionares;;
+3276;;FIGO;IIIA1;IIIA1;IIIA1;;
+3277;;FIGO;IIIA2;IIIA2;IIIA2;;
+3278;;RECEP_ESTROG;1;1%;1%;;1
+3279;;RECEP_ESTROG;0;Negatiu;Negativo;;0
+3280;;RECEP_ESTROG;255;Desconegut;Desconocido;;255
+3281;;RECEP_PROGEST;1;1%;1%;;1
+3282;;RECEP_PROGEST;0;Negatiu;Negativo;;0
+3283;;RECEP_PROGEST;255;Desconegut;Desconocido;;255
+3285;;HER2;0;Negatiu;Negativo;;2
+3286;;HER2;255;Desconegut;Desconocido;;7
+3287;;RECEP_ESTROG;254;Indeterminat;Indeterminado;;254
+3288;;RECEP_PROGEST;254;Indeterminat;Indeterminado;;254
+3289;;HER2;254;Indeterminat;Indeterminado;;6
+3290;;RECEP_ESTROG;;;;;-1
+3291;;RECEP_PROGEST;;;;;-1
+3292;;HER2;;;;;1
+3294;;HER2;1;Positiu;Positivo;;3
+3295;;RECEP_ESTROG;2;2%;2%;;2
+3296;;RECEP_ESTROG;3;3%;3%;;3
+3297;;RECEP_ESTROG;4;4%;4%;;4
+3298;;RECEP_ESTROG;5;5%;5%;;5
+3299;;RECEP_ESTROG;6;6%;6%;;6
+3300;;RECEP_ESTROG;7;7%;7%;;7
+3301;;RECEP_ESTROG;8;8%;8%;;8
+3302;;RECEP_ESTROG;9;9%;9%;;9
+3303;;RECEP_ESTROG;10;10-19%;10-19%;;10
+3304;;RECEP_ESTROG;20;20-29%;20-29%;;20
+3305;;RECEP_ESTROG;30;30-39%;30-39%;;30
+3306;;RECEP_ESTROG;40;40-49%;40-49%;;40
+3307;;RECEP_ESTROG;50;50-59%;50-59%;;50
+3308;;RECEP_ESTROG;60;60-69%;60-69%;;60
+3309;;RECEP_ESTROG;70;70-79%;70-79%;;70
+3310;;RECEP_ESTROG;80;80-89%;80-89%;;80
+3311;;RECEP_ESTROG;90;90-100%;90-100%;;90
+3312;;RECEP_ESTROG;100;Positiu;Positivo;;100
+3313;;RECEP_PROGEST;2;2%;2%;;2
+3314;;RECEP_PROGEST;3;3%;3%;;3
+3315;;RECEP_PROGEST;4;4%;4%;;4
+3316;;RECEP_PROGEST;5;5%;5%;;5
+3317;;RECEP_PROGEST;6;6%;6%;;6
+3318;;RECEP_PROGEST;7;7%;7%;;7
+3319;;RECEP_PROGEST;8;8%;8%;;8
+3320;;RECEP_PROGEST;9;9%;9%;;9
+3321;;RECEP_PROGEST;10;10-19%;10-19%;;10
+3322;;RECEP_PROGEST;20;20-29%;20-29%;;20
+3323;;RECEP_PROGEST;30;30-39%;30-39%;;30
+3324;;RECEP_PROGEST;40;40-49%;40-49%;;40
+3325;;RECEP_PROGEST;50;50-59%;50-59%;;50
+3326;;RECEP_PROGEST;60;60-69%;60-69%;;60
+3327;;RECEP_PROGEST;70;70-79%;70-79%;;70
+3328;;RECEP_PROGEST;80;80-89%;80-89%;;80
+3329;;RECEP_PROGEST;90;90-100%;90-100%;;90
+3330;;RECEP_PROGEST;100;Positiu;Positivo;;100
+3331;;KI67;;;;;-1
+3332;;KI67;0;Negatiu;Negativo;;0
+3333;;KI67;1;1%;1%;;1
+3334;;KI67;10;10%;10%;;10
+3335;;KI67;100;Positiu;Positivo;;100
+3337;;KI67;20;20-29%;20-29%;;20
+3338;;KI67;254;Indeterminat;Indeterminado;;254
+3339;;KI67;255;Desconegut;Desconocido;;255
+3341;;KI67;30;30-39%;30-39%;;30
+3343;;KI67;40;40-49%;40-49%;;40
+3345;;KI67;50;50-59%;50-59%;;50
+3347;;KI67;60;60-69%;60-69%;;60
+3349;;KI67;70;70-79%;70-79%;;70
+3351;;KI67;80;80-89%;80-89%;;80
+3353;;KI67;90;90-100%;90-100%;;90
+3354;;BRCA1;;;;;1
+3355;;BRCA1;0;Negatiu;Negativo;;2
+3356;;BRCA1;1;Positiu;Positivo;;3
+3358;;BRCA1;254;Indeterminat;Indeterminado;;6
+3359;;BRCA1;255;Desconegut;Desconocido;;7
+3360;;BRCA2;;;;;1
+3361;;BRCA2;0;Negatiu;Negativo;;2
+3362;;BRCA2;1;Positiu;Positivo;;3
+3363;;BRCA2;254;Indeterminat;Indeterminado;;6
+3364;;BRCA2;255;Desconegut;Desconocido;;7
+3365;;BRCA_PLUS;;;;;1
+3366;;BRCA_PLUS;0;Negatiu;Negativo;;2
+3367;;BRCA_PLUS;1;Positiu;Positivo;;3
+3368;;BRCA_PLUS;254;Indeterminat;Indeterminado;;6
+3369;;BRCA_PLUS;255;Desconegut;Desconocido;;7
+3370;;EGFR;0;Wildtype;Wildtype;;
+3371;;EGFR;1;Mutat;Mutado;;
+3372;;EGFR;254;Indeterminat;Indeterminado;;
+3373;;EGFR;255;Desconegut;Desconocido;;
+3374;;EGFR;;;;;
+3375;;BRAF;0;Wildtype;Wildtype;;
+3376;;BRAF;1;Mutat;Mutado;;
+3377;;BRAF;254;Indeterminat;Indeterminado;;
+3378;;BRAF;255;Desconegut;Desconocido;;
+3379;;BRAF;;;;;
+3380;;KRAS;0;Wildtype;Wildtype;;
+3381;;KRAS;1;Mutat;Mutado;;
+3382;;KRAS;254;Indeterminat;Indeterminado;;
+3383;;KRAS;255;Desconegut;Desconocido;;
+3384;;KRAS;;;;;
+3385;;RAS;0;Wildtype;Wildtype;;
+3386;;RAS;1;Mutat;Mutado;;
+3387;;RAS;254;Indeterminat;Indeterminado;;
+3388;;RAS;255;Desconegut;Desconocido;;
+3389;;RAS;;;;;
+3390;;IPI;0;0;0;;0
+3391;;IPI;1;1;1;;1
+3392;;IPI;2;2;2;;2
+3393;;IPI;3;3;3;;3
+3394;;IPI;4;4;4;;4
+3395;;IPI;5;5;5;;5
+3396;;IPI;6;6;6;;6
+3397;;IPI;7;7;7;;7
+3398;;IPI;;;;;
+3399;;IPSS;0;0 Baix risc;0 Bajo riesgo;;
+3400;;IPSS;5;0.5 - 1 Risc intermig - 1;0.5 - 1 Riesgo intermedio - 1;;
+3401;;IPSS;10;1.5 - 2 Risc intermig - 2;1.5 - 2 Riesgo intermedio - 2;;
+3403;;IPSS;20;>2 Alt risc;>2 Alto riesgo;;
+3407;;IPSS;;;;;
+3410;;QUE_COMITE;1;Pulmó;Pulmón;;
+3411;;QUE_COMITE;2;Digestiu;Digestivo;;
+3412;;QUE_COMITE;3;Mama;Mama;;
+3413;;QUE_COMITE;4;Neuro-onco;Neuro-onco;;
+3414;;QUE_COMITE;5;P. Limfoide;P. Limfoide;;
+3415;;QUE_COMITE;6;P.Mieloide;P.Mieloide;;
+3416;;QUE_COMITE;7;Pell i melanoma;Piel y melanoma;;
+3417;;QUE_COMITE;8;Cap i Coll;Cabeza y cuello;;
+3418;;QUE_COMITE;9;Urològics;Urológicos;;
+3419;;QUE_COMITE;10;Ginecològics;Ginecológicos;;
+3420;;QUE_COMITE;11;Endocrí;Endocrino;;
+3421;;QUE_COMITE;12;Hepatopancreàticbiliar;Hepatopancreáticobiliar;;
+3422;;QUE_COMITE;13;Esofagogàstrics;Esofagogàstricos;;
+3423;;QUE_COMITE;;;;;
+3424;;CENTRES;1;Hospital Santa Caterina;Hospital Santa Caterina;;
+3425;;CENTRES;2;Hospital de Palamós;Hospital de Palamós;;
+3426;;CENTRES;3;Hospital Sant Jaume d’Olot;Hospital Sant Jaume d’Olot;;
+3427;;CENTRES;4;Hospital Dr. Josep Trueta;Hospital Dr. Josep Trueta;;
+3428;;CENTRES;5;Clínica Girona;Clínica Girona;;
+3433;;CENTRES;10;Clínica Salus Infirmorum;Clínica Salus Infirmorum;;
+3434;;CENTRES;11;CTD;CTD;;
+3435;;CENTRES;12;Ambulatori Güell;Ambulatori Güell;;
+3436;;CENTRES;13;Gabinet Diagnòstic;Gabinet Diagnòstic;;
+3437;;CENTRES;14;Hospital de Bellvitge;Hospital de Bellvitge;;
+3438;;CENTRES;15;Hospital de Sant Pau;Hospital de Sant Pau;;
+3439;;CENTRES;16;Clínica Santa Creu;Clínica Santa Creu;;
+3440;;CENTRES;17;Clínica Dexeus;Clínica Dexeus;;
+3441;;CENTRES;18;Sagrada Familia – BCN;Sagrada Familia – BCN;;
+3442;;CENTRES;19;Hospital de Can Ruti;Hospital de Can Ruti;;
+3443;;CENTRES;20;Hospital Parc Taulí;Hospital Parc Taulí;;
+3444;;CENTRES;21;Hospital de Campdevànol;Hospital de Campdevànol;;
+3445;;CENTRES;22;Hospital de la Vall d’Hebron;Hospital de la Vall d’Hebron;;
+3446;;CENTRES;23;Consulta privada Dr. Viladiu;Consulta privada Dr. Viladiu;;
+3447;;CENTRES;24;Clínica Quirón;Clínica Quirón;;
+3448;;CENTRES;25;Hospital de Vic;Hospital de Vic;;
+3449;;CENTRES;26;Hospital Clínic i Provincial;Hospital Clínic i Provincial;;
+3450;;CENTRES;27;Clínica Corachán;Clínica Corachán;;
+3451;;CENTRES;28;Clínica Platón;Clínica Platón;;
+3452;;CENTRES;29;Hospital de Sant Celoni;Hospital de Sant Celoni;;
+3453;;CENTRES;30;Hospital Sant Jaume de Calella;Hospital Sant Jaume de Calella;;
+3454;;CENTRES;31;Hospital del Mar;Hospital del Mar;;
+3455;;CENTRES;32;Registro Nacional de Tumores Infantiles;Registro Nacional de Tumores Infantiles;;
+3456;;CENTRES;33;Fundació Puigvert;Fundació Puigvert;;
+3457;;CENTRES;34;Clínica Sagrat Cor;Clínica Sagrat Cor;;
+3458;;CENTRES;35;Hospital Sant Joan de Deu;Hospital Sant Joan de Deu;;
+3459;;CENTRES;36;Geriàtric Creu de Palau – Girona;Geriàtric Creu de Palau – Girona;;
+3460;;CENTRES;37;Centre Dermatològic Girona;Centre Dermatològic Girona;;
+3461;;CENTRES;38;Teknon;Teknon;;
+3462;;CENTRES;40;CEESCAT;CEESCAT;;
+3464;;CENTRES;97;privat Catalunya;privado Catalunya;;
+3465;;CENTRES;98;Altres països;Otros paises;;
+3466;;CENTRES;99;Desconegut;Desconocido;;
+3467;;CENTRES;;;;;
+3468;;METILAT;;;;;
+3469;;METILAT;1;Metilat;Metilato;;
+3470;;METILAT;2;No Metilat;No Metilato;;
+3471;;METILAT;9;Desconegut;Desconocido;;
+3472;;G_PN;;;;;
+3473;;G_PN;1;Positiu;Positivo;;
+3474;;G_PN;0;Negatiu;Negativo;;
+3475;;G_PN;9;Desconegut;Desconocido;;
+3476;;G_SN;;;;;
+3477;;G_SN;0;No;No;;
+3478;;G_SN;1;Sí;Sí;;
+3479;;G_SN;9;Desconegut;Desconocido;;
+3480;;SOKAL;;;;;
+3481;;SOKAL;0;<0.8: Baix risc;<0.8: Riesgo bajo;;
+3482;;SOKAL;1;0.8-1.2: Risc intermig;0.8-1.2: Riesgo intermedio;;
+3483;;SOKAL;2;>1.2: Alt risc;>1.2: Riesgo alto;;
+3484;;IPSS_MF;;;;;
+3485;;IPSS_MF;0;0: Baix Risc;0: Riesgo bajo;;
+3486;;IPSS_MF;1;1: Risc intermig 1;1: Riesgo intermedio 1;;
+3487;;IPSS_MF;2;2: Risc intermig 2;2: Riesgo intermedio 2;;
+3488;;IPSS_MF;3;>=3: Alt risc;>=3: Riesgo alto;;
+3489;;RISC_PV;;;;;
+3490;;RISC_PV;0;0: Baix Risc;0: Riesgo bajo;;
+3491;;RISC_PV;1;1: Alt Risc;1: Riesgo alto;;
+3492;;RISC_TE;;;;;
+3493;;RISC_TE;0;0: Baix Risc;0: Riesgo bajo;;
+3494;;RISC_TE;1;1: Alt Risc;1: Riesgo alto;;
+3495;;IPI;8;8;8;;8
+3496;;IPI;9;9;9;;9
+3497;;IPI;10;10;10;;10
+3498;;IPI;11;11;11;;10
+3499;;ARBOR_E;IIIS;IIIS: Amb afectació de melsa;IIIS: Con afectación de bazo;;
+3500;;QUE_COMITE;14;Dolor;Dolor;;
+3501;;QUE_COMITE;15;Mieloma;Mieloma;;
+3502;;CLARK;255;Desconegut;Desconocido;;255
+3503;;BRESLOW;255;Desconegut;Desconocido;;255
+3504;;FIGO;255;Desconegut;Desconocido;;255
+3505;;GLEASON;255;Desconegut;Desconocido;;255
+3506;;VPH;1;Positiu;Positivo;;
+3507;;VPH;0;Negatiu;Negativo;;
+3508;;VPH;9;Desconegut;Desconocido;;
+3509;;VPH;;;;;
+3510;;GRAU_TNE;;;;;
+3511;;GRAU_TNE;1;G1: Baix grau;G1: Grado bajo;;1
+3512;;GRAU_TNE;2;G2: Grau intermedi;G2: Grado intermedio;;2
+3513;;GRAU_TNE;3;G3: Alt grau;G3: Grado alto;;3
+3514;;GRAU_TNE;255;Desconegut;Desconocido;;255
+3515;;QUE_COMITE;16;Oncologia de precisió;Oncología de precisión;;
+3516;;QUE_COMITE;17;Colorectal;Colorectal;;
+3517;;CENTRES;41;Hospital Moisés Broggi;Hospital Moisés Broggi;;
+3518;;CENTRES;42;CSS Bernat Jaume Figueres;CSS Bernat Jaume Figueres;;
+3519;;CENTRES;43;CSS Gent Gran Palamós;CSS Gent Gran Palamós;;
+3520;;CENTRES;44;Hospital de Mataró;Hospital de Mataró;;
+3521;;FIGO;IA3;IA3;IA3;;
+3522;;FIGO;IIIB1;IIIB1;IIIB1;;
+3523;;FIGO;IIIB2;IIIB2;IIIB2;;
+3524;;FIGO;IIIC1i;IIIC1i;IIIC1i;;
+3525;;FIGO;IIIC1ii;IIIC1ii;IIIC1ii;;
+3526;;FIGO;IIIC2i;IIIC2i;IIIC2i;;
+3527;;FIGO;IIIC2ii;IIIC2ii;IIIC2ii;;
+3528;;FIGO;IVC;IVC;IVC;;
+3531;;B_CARREGA;;;;;
+3532;;B_CARREGA;1;B0: molt baixa;B0: muy baja;;
+3533;;B_CARREGA;2;B1: baixa;B1: baja;;
+3534;;B_CARREGA;3;B2: alta;B2: alta;;
+3535;;B_CARREGA;255;Desconegut o indeterminat;Desconocido o indeterminado;;255
+3536;;JAK2;;;;;
+3537;;JAK2;0;Negatiu;Negativo;;
+3538;;JAK2;1;Positiu;Positivo;;
+3539;;JAK2;255;Desconegut o indeterminat;Desconocido o indeterminado;;
+3541;;CALR;;;;;
+3543;;CALR;1;Positiu;Positivo;;
+3544;;CALR;255;Desconegut o indeterminat;Desconocido o indeterminado;;
+3545;;MPL;;;;;
+3546;;MPL;0;Negatiu;Negativo;;
+3547;;MPL;1;Positiu;Positivo;;
+3548;;MPL;255;Desconegut o indeterminat;Desconocido o indeterminado;;
+3549;;H_PYLORI;;;;;
+3550;;H_PYLORI;0;Negatiu;Negativo;;
+3551;;H_PYLORI;1;Positiu;Positivo;;
+3552;;H_PYLORI;255;Desconegut o indeterminat;Desconocido o indeterminado;;
+3554;;CALR;0;Negatiu;Negativo;;
+3557;;IPSS_R;;;;;
+3558;;IPSS_R;1;Risc molt baix (<= 1,5 punts);Riesgo muy bajo (<= 1,5 puntos);;
+3559;;IPSS_R;2;Risc baix (> 1,5 - 3 punts);Riesgo bajo (>1,5 - 3 puntos);;
+3560;;IPSS_R;3;Risc intermedi (>3 - 4,5 punts);Riesgo intermedio (>3 - 4,5 puntos);;
+3561;;IPSS_R;4;Risc alt (> 4,5 - 6 punts);Riesgo alto (> 4,5 - 6 puntos);;
+3562;;IPSS_R;5;Risc molt alt (> 6 punts);Riesgo muy alto (> 6 puntos);;
+3563;;IPSS_R;255;Desconegut;Desconocido;;255
+3564;;METODE_DX;;;;;
+3565;;METODE_DX;1;1 - Diagnòstic clínic;1 - Diagnóstico clínico;;
+3566;;METODE_DX;2;2 - Investigació clínica;2 - Investigación clínica;;
+3567;;METODE_DX;4;4 - Tests inmunològics i/o bioquímics específics;4 - Tests inmunológicos y/o bioquímicos específicos;;
+3568;;METODE_DX;5;5 - Citologia;5 - Citología;;
+3569;;METODE_DX;6;6 - Biòpsia de metàstasi;6 - Biopsia de metástasis;;
+3570;;METODE_DX;7;7 - Biòpsia de tumor principal;7 - Biopsia de tumor principal;;
+3571;;METODE_DX;9;9 - Desconegut;9 - Desconocido;;
+3572;;LAT;;;;;
+3573;;LAT;1;Dreta;Derecha;;
+3574;;LAT;2;Esquerra;Izquierda;;
+3575;;LAT;3;Unilateral SAI;Unilateral SAI;;
+3576;;LAT;4;Bilateral;Bilateral;;
+3577;;COMITE;;;;;
+3578;;COMITE;1;Sí;Sí;;
+3579;;SEXE;;;;;
+3580;;SEXE;H;Home;Hombre;;
+3581;;SEXE;D;Dona;Mujer;;
+3582;;SEXE;T;Trans;Trans;;
+3583;;COVID;;;;;
+3584;;COVID;0;No;No;;
+3585;;COVID;1;Sí;Sí;;
+3586;;VACUNA;;;;;
+3587;;VACUNA;0;No vacunat;No vacunado;;
+3588;;VACUNA;1;Pfizer;Pfizer;;
+3589;;VACUNA;2;Moderna;Moderna;;
+3590;;VACUNA;3;Astra-Zeneca;Astra-Zeneca;;
+3591;;VACUNA;4;Jannsen;Jannsen;;
+3592;;VACUNA;5;Hipra;Hipra;;
+3593;;VACUNA;8;Altres;Otras;;
+3594;;VACUNA;9;Desconeguda;Desconocida;;
+3595;;PM_ENDOMETRI;;;;;
+3596;;PM_ENDOMETRI;0;Wildtype;Wildtype;;
+3597;;PM_ENDOMETRI;1;Mutat;Mutado;;
+3598;;PM_ENDOMETRI;2;Hipermutat;Hipermutado;;
+3599;;PM_ENDOMETRI;3;Ultramutat;Ultramutado;;
+3600;;PM_ENDOMETRI;254;Indeterminat;Indeterminado;;254
+3601;;PM_ENDOMETRI;255;Desconegut;Desconocido;;255
+3602;;METODE_DX;8;8 - Marcadors moleculars;8 - Marcadores moleculares;;
+3603;;G_WM;;;;;
+3604;;G_WM;0;Wildtype;Wildtype;;
+3605;;G_WM;1;Mutat;Mutado;;
+3606;;G_WM;254;Indeterminat;Indeterminado;;
+3607;;G_WM;255;Desconegut;Desconocido;;
+3608;;BRCA_TIPUS;;;;;
+3609;;BRCA_TIPUS;1;Somàtic;Somático;;
+3610;;BRCA_TIPUS;2;Germinal;Germinal;;
+3611;;KI67;2;2%;2%;;2
+3612;;KI67;3;3%;3%;;3
+3613;;KI67;4;4%;4%;;4
+3614;;KI67;5;5%;5%;;5
+3615;;KI67;6;6%;6%;;6
+3616;;KI67;7;7%;7%;;7
+3617;;KI67;8;8%;8%;;8
+3618;;KI67;9;9%;9%;;9
+3619;;MITOSIS;;;;;
+3620;;MITOSIS;0;Negatiu;Negativo;;0
+3621;;MITOSIS;1;1;1;;1
+3622;;MITOSIS;2;2;2;;2
+3623;;MITOSIS;3;3;3;;3
+3624;;MITOSIS;4;4;4;;4
+3625;;MITOSIS;5;5;5;;5
+3626;;MITOSIS;6;6;6;;6
+3627;;MITOSIS;7;7;7;;7
+3628;;MITOSIS;8;8;8;;8
+3629;;MITOSIS;9;9;9;;9
+3630;;MITOSIS;10;10;10;;10
+3631;;MITOSIS;11;nov-19;nov-19;;11
+3632;;MITOSIS;20;>=20;>=20;;20
+3633;;MITOSIS;254;Indeterminat;Indeterminado;;254
+3634;;MITOSIS;255;Desconegut;Desconocido;;255
+3635;;NECROSIS;;;;;
+3636;;NECROSIS;0;Absent;Ausente;;0
+3637;;NECROSIS;1;Present;Presente;;1
+3638;;NECROSIS;49;<50%;<50%;;49
+3639;;NECROSIS;100;>=50%;>=50%;;100
+3640;;NECROSIS;254;Indeterminat;Indeterminado;;254
+3641;;NECROSIS;255;Desconegut;Desconocido;;255
+3647;;MIDA_TUM;;;;;
+3648;;MIDA_TUM;0;Negatiu;Negativo;;0
+3649;;MIDA_TUM;1;1;1;;1
+3650;;MIDA_TUM;2;2;2;;2
+3651;;MIDA_TUM;3;3;3;;3
+3652;;MIDA_TUM;4;4;4;;4
+3653;;MIDA_TUM;5;5;5;;5
+3654;;MIDA_TUM;6;6;6;;6
+3655;;MIDA_TUM;7;7;7;;7
+3656;;MIDA_TUM;8;8;8;;8
+3657;;MIDA_TUM;9;9;9;;9
+3658;;MIDA_TUM;10;10;10;;10
+3659;;MIDA_TUM;11;nov-19;nov-19;;11
+3660;;MIDA_TUM;20;>=20;>=20;;20
+3661;;MIDA_TUM;254;Indeterminat;Indeterminado;;254
+3662;;MIDA_TUM;255;Desconegut;Desconocido;;255
+3685;;VEB;;;;;
+3686;;VEB;0;Negatiu;Negativo;;
+3687;;VEB;1;Positiu;Positivo;;
+3688;;VEB;254;Indeterminat;Indeterminado;;
+3689;;VEB;255;Desconegut;Desconocido;;
+3915;;KI67;11;11%;11%;;11
+3916;;KI67;12;12%;12%;;12
+3917;;KI67;13;13%;13%;;13
+3918;;KI67;14;14%;14%;;14
+3919;;KI67;15;15%;15%;;15
+3920;;KI67;16;16%;16%;;16
+3921;;KI67;17;17%;17%;;17
+3922;;KI67;18;18%;18%;;18
+3923;;KI67;19;19%;19%;;19
+3924;;BIOMARK;;;;;
+3925;;BIOMARK;0;Wild Type;Wild Type;;0
+3926;;BIOMARK;1;Mutat;Mutado;;2
+3927;;BIOMARK;254;Indeterminat;Indeterminado;;254
+3928;;BIOMARK;255;Desconegut;Desconocido;;255
+3929;;TIPUS_BIOMARK;;;;;
+3930;;TIPUS_BIOMARK;1;Somàtic;Somático;;1
+3931;;TIPUS_BIOMARK;2;Germinal;Germinal;;2
+3932;;BIOMARK;2;Metilat;Metilato;;4
+3933;;BIOMARK;3;Conservada;Conservada;;6
+3934;;BIOMARK;4;Perdua expressió;Pérdida expresión;;7
+3935;;CENTRES;6;Hospital de Figueres;Hospital de Figueres;;
+3936;;CENTRES;7;Hospital Comarcal de la Selva – Blanes;Hospital Comarcal de la Selva – Blanes;;
+3937;;CENTRES;8;Clínica Bofill;Clínica Bofill;;
+3938;;CENTRES;96;ABS;ABS;;
+3939;;CENTRES;9;Centre Quirúrgic Onyar (antiga Clínica Aliança);Centre Quirúrgic Onyar (antiga Clínica Aliança);;
+3940;;BIOMARK;5;Expressat;Expresado;;8
+3941;;BIOMARK;6;Patogènica;Patogénica;;10
+3942;;BIOMARK;7;Probablement patogènica;Probablemente patogénica;;11
+3943;;BIOMARK;8;No metilat;No metilato;;5
+3944;;BIOMARK;9;No expressat;No expresado;;9
+3945;;BIOMARK;10;Wild Type (NGS);Wild Type (NGS);;1
+3946;;BIOMARK;11;Mutat (NGS);Mutado (NGS);;3
+3947;;UNIT_MITOSIS;;;;;
+3948;;UNIT_MITOSIS;CGA;CGA;CGA;;1
+3949;;UNIT_MITOSIS;HPF;HPF;HPF;;6
+3950;;UNIT_MITOSIS;MM2;MM2;MM2;;10
+3951;;R_ISS;;;;;
+3952;;R_ISS;1;1: Risc baix;1: Riesgo bajo;;
+3953;;R_ISS;2;2: Risc mig;2: Riesgo medio;;
+3954;;R_ISS;3;3: Risc alt;3: Riesgo alto;;
+3955;;UNIT_MITOSIS;5-CGA;5-CGA;5-CGA;;2
+3956;;UNIT_MITOSIS;10-CGA;10-CGA;10-CGA;;3
+3957;;UNIT_MITOSIS;20-CGA;20-CGA;20-CGA;;4
+3958;;UNIT_MITOSIS;50-CGA;50-CGA;50-CGA;;5
+3959;;UNIT_MITOSIS;10-HPF;10-HPF;10-HPF;;7
+3960;;UNIT_MITOSIS;25-HPF;25-HPF;25-HPF;;8
+3961;;UNIT_MITOSIS;50-HPF;50-HPF;50-HPF;;9
+3962;;UNIT_MITOSIS;2-MM2;2-MM2;2-MM2;;11
+3963;;UNIT_MITOSIS;5-MM2;5-MM2;5-MM2;;12
+3964;;UNIT_MITOSIS;10-MM2;10-MM2;10-MM2;;13
+3965;;LAT;5;Linia Mitja;Linea media;;
+3966;;GRAU_SNC;9;9;9;;
+3967;;COMITE;0;No;No;;
+3968;;MULTIFOCAL;;;;;
+3969;;MULTIFOCAL;0;No;No;;
+3970;;MULTIFOCAL;1;Sí;Sí;;
+3971;;R_ISS;9;9: No calculable;9: No calculable;;
+4968;;UNIT_MITOSIS;Desconegut;Desconegut;Desconocido;;
+4969;;FIGO;IC1;IC1;IC1;;
+4970;;FIGO;IC2;IC2;IC2;;
+4971;;FIGO;IC3;IC3;IC3;;
