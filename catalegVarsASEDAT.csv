@@ -1,8 +1,4 @@
 "rowID","ltum","categ","valor","descr","descrES","edicio","ordre"
-53,,CLARK,,,,,
-54,,AC,,,,,
-55,,FIGO,,,,,
-56,,GLEASON,,,,,
 57,,CLARK,I,I: Lesions que només comprometen l’epidermis (melanoma in situ); no invasiu,I: Lesiones que solo compromenten epidermis; no invasivo,,
 58,,CLARK,II,II: Invasió de la dermis papil·lar; no arriba a la interfície dèrmica papil·lar reticular,II: Invasión de la dermis papilar; no llega a la interfaz dérmica papilar reticular,,
 59,,CLARK,III,"III: La invasió omple i expandeix la dermis papil·lar, però no penetra la dermis reticular","III: La invasión llena y expande la dermis papilar, pero no penetra dermis reticular",,
@@ -142,9 +138,6 @@
 212,,N,"1a(sn)","1a(sn)","1a(sn)","8",
 213,,N,"4a","4a","4a","8",
 214,,N,"4b","4b","4b","8",
-219,,T,,,,,
-220,,N,,,,,
-221,,M,,,,,
 223,,ESTADI,,,,,
 224,,FIGO,IIIA1ii,IIIA1ii,IIIA1ii,,
 1219,,BRESLOW,,,,,
